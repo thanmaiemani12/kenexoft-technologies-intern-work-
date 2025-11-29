@@ -1,0 +1,4 @@
+Timestamp,Device_ID,User,Event_Type,Severity,Source_IP,Destination_IP,Process
+2025-09-12 10:15:23,EP-001,alice,Login Success,Low,192.168.1.10,10.0.0.5,explorer.exe
+2025-09-12 10:17:45,EP-002,bob,Login Failed,Medium,192.168.1.15,10.0.0.5,chrome.exe
+2025-09-12 10:20:11,EP-003,charlie,Malware Detected,High,192.168.1.25,10.0.0.12,antivirus.exe

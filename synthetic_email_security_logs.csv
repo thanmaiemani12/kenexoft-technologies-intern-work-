@@ -1,0 +1,501 @@
+timestamp,sender,recipient,subject,source_ip,attack_type,status,action_taken,message_size_kb,attachments,url_links
+2025-08-13 14:46:31,mallory@evil.com,support@company.com,Invoice attached,192.168.1.15,None,Clean,Delivered,546,2,3
+2025-08-10 16:18:13,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.1,None,Clean,Delivered,4892,4,0
+2025-08-11 20:46:48,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,203.0.113.6,None,Clean,Delivered,3185,2,0
+2025-08-06 15:41:07,spam@phish.com,support@company.com,You've won a prize!,203.0.113.9,None,Clean,Delivered,4065,2,1
+2025-08-08 15:53:26,alice@example.com,it@company.com,You've won a prize!,192.168.1.15,Spam,Suspicious,Quarantined,4447,0,1
+2025-08-01 22:21:42,charlie@example.net,support@company.com,Invoice attached,203.0.113.2,None,Clean,Delivered,501,2,3
+2025-08-01 12:35:06,charlie@example.net,it@company.com,Security Alert: Suspicious login detected,192.168.1.7,Phishing,Malicious,Quarantined,4132,2,3
+2025-08-07 12:43:08,bob@example.org,john@company.com,Urgent: Account verification needed,192.168.1.5,Phishing,Malicious,Blocked,4412,2,1
+2025-08-14 15:47:01,alice@example.com,sarah@company.com,Meeting schedule,203.0.113.8,Spam,Suspicious,Blocked,2944,2,2
+2025-08-04 11:46:41,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.6,None,Clean,Delivered,3144,3,0
+2025-08-12 12:33:00,bob@example.org,john@company.com,Monthly report,192.168.1.8,Phishing,Malicious,Blocked,4889,0,3
+2025-08-05 22:42:40,alice@example.com,sarah@company.com,Urgent: Account verification needed,203.0.113.2,Malware,Malicious,Quarantined,2206,1,2
+2025-08-13 14:50:33,alice@example.com,john@company.com,Monthly report,192.168.1.15,None,Clean,Delivered,2314,1,1
+2025-08-14 17:30:38,spam@phish.com,sarah@company.com,Project update,192.168.1.1,None,Clean,Delivered,4433,4,1
+2025-08-08 04:53:59,charlie@example.net,john@company.com,Project update,203.0.113.1,Spam,Suspicious,Blocked,1096,3,1
+2025-08-05 07:48:08,charlie@example.net,it@company.com,Security Alert: Suspicious login detected,192.168.1.11,None,Clean,Delivered,4398,2,0
+2025-08-04 20:39:01,bob@example.org,support@company.com,You've won a prize!,192.168.1.9,None,Clean,Delivered,1811,2,1
+2025-08-01 23:23:16,mallory@evil.com,john@company.com,Urgent: Account verification needed,203.0.113.7,None,Clean,Delivered,4965,0,0
+2025-08-13 01:48:00,bob@example.org,john@company.com,Monthly report,192.168.1.14,Malware,Malicious,Quarantined,2765,1,0
+2025-08-04 01:01:18,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.10,None,Clean,Delivered,843,2,3
+2025-08-06 02:13:06,spam@phish.com,sarah@company.com,Project update,192.168.1.11,None,Clean,Delivered,4582,3,3
+2025-08-11 02:39:04,spam@phish.com,support@company.com,Monthly report,203.0.113.5,None,Clean,Delivered,3384,0,0
+2025-08-08 22:45:28,spam@phish.com,it@company.com,You've won a prize!,203.0.113.2,None,Clean,Delivered,4384,1,0
+2025-08-11 01:23:10,bob@example.org,support@company.com,Security Alert: Suspicious login detected,203.0.113.6,None,Clean,Delivered,2375,4,1
+2025-08-09 06:37:21,spam@phish.com,john@company.com,Meeting schedule,192.168.1.13,None,Clean,Delivered,1495,0,2
+2025-08-13 17:01:16,charlie@example.net,it@company.com,You've won a prize!,192.168.1.5,None,Clean,Delivered,4172,1,1
+2025-08-04 08:40:14,charlie@example.net,support@company.com,Monthly report,192.168.1.18,Phishing,Malicious,Blocked,4256,0,1
+2025-08-03 16:34:17,alice@example.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.6,None,Clean,Delivered,2970,2,3
+2025-08-14 02:48:17,alice@example.com,support@company.com,You've won a prize!,192.168.1.17,None,Clean,Delivered,2016,0,3
+2025-08-07 10:05:34,spam@phish.com,support@company.com,Project update,192.168.1.7,None,Clean,Delivered,1352,3,2
+2025-08-14 09:56:43,spam@phish.com,john@company.com,Meeting schedule,192.168.1.4,Spam,Suspicious,Blocked,2687,4,1
+2025-08-07 21:09:46,spam@phish.com,support@company.com,Meeting schedule,192.168.1.11,None,Clean,Delivered,4256,2,1
+2025-08-11 02:00:58,alice@example.com,support@company.com,You've won a prize!,192.168.1.1,None,Clean,Delivered,1017,2,0
+2025-08-09 17:52:12,bob@example.org,support@company.com,Project update,203.0.113.5,Spoofing,Suspicious,Quarantined,4912,4,0
+2025-08-05 22:44:51,mallory@evil.com,sarah@company.com,You've won a prize!,203.0.113.4,None,Clean,Delivered,509,5,0
+2025-08-12 23:50:38,bob@example.org,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.18,None,Clean,Delivered,4113,3,2
+2025-08-03 17:27:32,charlie@example.net,support@company.com,Monthly report,203.0.113.3,None,Clean,Delivered,1906,4,2
+2025-08-10 21:59:36,alice@example.com,sarah@company.com,Project update,192.168.1.18,None,Clean,Delivered,1808,0,1
+2025-08-11 19:08:53,bob@example.org,john@company.com,Monthly report,192.168.1.1,None,Clean,Delivered,4216,1,2
+2025-08-13 22:29:05,mallory@evil.com,support@company.com,Project update,203.0.113.6,None,Clean,Delivered,444,3,0
+2025-08-12 09:12:12,mallory@evil.com,john@company.com,Invoice attached,192.168.1.8,Malware,Malicious,Blocked,1280,0,3
+2025-08-01 21:49:44,spam@phish.com,sarah@company.com,Meeting schedule,192.168.1.8,None,Clean,Delivered,3594,3,0
+2025-08-10 16:04:55,spam@phish.com,sarah@company.com,Monthly report,192.168.1.19,Spoofing,Suspicious,Quarantined,2017,3,3
+2025-08-13 21:47:44,mallory@evil.com,john@company.com,Project update,192.168.1.18,Spam,Suspicious,Quarantined,4107,1,1
+2025-08-09 07:34:15,bob@example.org,john@company.com,Monthly report,203.0.113.1,None,Clean,Delivered,3967,3,3
+2025-08-04 15:05:47,spam@phish.com,it@company.com,Urgent: Account verification needed,203.0.113.3,None,Clean,Delivered,1255,0,1
+2025-08-10 21:45:14,spam@phish.com,john@company.com,Meeting schedule,203.0.113.7,None,Clean,Delivered,701,5,2
+2025-08-09 05:58:54,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.4,None,Clean,Delivered,1496,4,2
+2025-08-11 21:03:14,charlie@example.net,john@company.com,Meeting schedule,203.0.113.2,None,Clean,Delivered,3504,5,2
+2025-08-02 04:01:03,mallory@evil.com,it@company.com,Project update,203.0.113.1,None,Clean,Delivered,1311,1,0
+2025-08-02 17:37:39,spam@phish.com,john@company.com,Urgent: Account verification needed,203.0.113.6,Spam,Suspicious,Blocked,4935,3,3
+2025-08-14 01:54:21,mallory@evil.com,sarah@company.com,Invoice attached,192.168.1.8,None,Clean,Delivered,248,3,0
+2025-08-12 04:51:28,mallory@evil.com,support@company.com,Invoice attached,203.0.113.3,None,Clean,Delivered,1302,0,3
+2025-08-05 01:53:45,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.2,None,Clean,Delivered,43,1,1
+2025-08-05 06:38:02,alice@example.com,it@company.com,Urgent: Account verification needed,203.0.113.1,None,Clean,Delivered,3737,4,0
+2025-08-01 14:37:04,mallory@evil.com,john@company.com,Monthly report,203.0.113.9,Spam,Suspicious,Quarantined,1441,5,3
+2025-08-11 14:46:10,spam@phish.com,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.3,None,Clean,Delivered,3320,2,1
+2025-08-12 15:03:05,alice@example.com,sarah@company.com,Meeting schedule,192.168.1.1,None,Clean,Delivered,2716,2,1
+2025-08-07 16:26:42,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.4,Spam,Suspicious,Blocked,4202,4,3
+2025-08-01 20:39:07,spam@phish.com,john@company.com,Project update,203.0.113.7,None,Clean,Delivered,352,1,3
+2025-08-13 16:43:24,mallory@evil.com,john@company.com,Urgent: Account verification needed,203.0.113.9,Spoofing,Suspicious,Blocked,3197,5,3
+2025-08-13 15:15:01,spam@phish.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.7,Spam,Suspicious,Blocked,3023,2,3
+2025-08-14 17:36:57,alice@example.com,sarah@company.com,Invoice attached,192.168.1.6,None,Clean,Delivered,66,3,2
+2025-08-08 01:44:00,bob@example.org,john@company.com,You've won a prize!,192.168.1.19,None,Clean,Delivered,2355,3,0
+2025-08-13 20:56:56,bob@example.org,john@company.com,Project update,192.168.1.15,None,Clean,Delivered,3349,1,2
+2025-08-14 02:46:34,alice@example.com,it@company.com,You've won a prize!,203.0.113.4,None,Clean,Delivered,4940,3,2
+2025-08-14 19:36:12,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.3,Phishing,Malicious,Blocked,4282,0,1
+2025-08-08 03:13:47,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.11,None,Clean,Delivered,2843,3,1
+2025-08-09 20:25:40,bob@example.org,john@company.com,Meeting schedule,192.168.1.11,None,Clean,Delivered,205,0,3
+2025-08-05 09:09:28,bob@example.org,it@company.com,You've won a prize!,192.168.1.11,None,Clean,Delivered,2125,0,2
+2025-08-03 11:05:28,alice@example.com,it@company.com,Project update,203.0.113.5,None,Clean,Delivered,1911,4,1
+2025-08-11 15:18:47,bob@example.org,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.12,None,Clean,Delivered,2017,3,2
+2025-08-02 10:58:10,bob@example.org,support@company.com,Meeting schedule,192.168.1.18,None,Clean,Delivered,1872,3,1
+2025-08-11 07:13:30,spam@phish.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.9,None,Clean,Delivered,2170,5,2
+2025-08-13 15:58:03,charlie@example.net,john@company.com,Urgent: Account verification needed,192.168.1.13,Spam,Suspicious,Blocked,4212,2,2
+2025-08-06 05:26:54,spam@phish.com,support@company.com,Monthly report,203.0.113.9,None,Clean,Delivered,4192,2,1
+2025-08-09 16:28:28,mallory@evil.com,john@company.com,Monthly report,192.168.1.19,None,Clean,Delivered,1788,5,0
+2025-08-04 04:12:21,mallory@evil.com,it@company.com,Urgent: Account verification needed,192.168.1.9,None,Clean,Delivered,3001,3,0
+2025-08-01 02:50:11,alice@example.com,sarah@company.com,You've won a prize!,192.168.1.16,None,Clean,Delivered,1833,5,3
+2025-08-07 03:14:31,charlie@example.net,support@company.com,Meeting schedule,192.168.1.6,None,Clean,Delivered,3384,2,1
+2025-08-14 22:18:34,bob@example.org,it@company.com,Invoice attached,203.0.113.5,Phishing,Malicious,Blocked,4959,0,3
+2025-08-12 06:49:17,charlie@example.net,john@company.com,Meeting schedule,192.168.1.8,None,Clean,Delivered,2440,2,1
+2025-08-13 03:08:12,bob@example.org,support@company.com,Invoice attached,192.168.1.6,None,Clean,Delivered,4008,2,2
+2025-08-07 05:12:53,bob@example.org,support@company.com,Monthly report,192.168.1.8,None,Clean,Delivered,2441,1,2
+2025-08-04 19:43:30,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.14,None,Clean,Delivered,1639,5,0
+2025-08-06 11:53:10,bob@example.org,it@company.com,Security Alert: Suspicious login detected,203.0.113.3,None,Clean,Delivered,1411,1,3
+2025-08-02 06:19:56,alice@example.com,it@company.com,Project update,192.168.1.6,Spam,Suspicious,Quarantined,4375,0,2
+2025-08-02 00:17:20,charlie@example.net,it@company.com,Urgent: Account verification needed,192.168.1.18,None,Clean,Delivered,47,3,3
+2025-08-11 12:19:58,alice@example.com,support@company.com,Monthly report,203.0.113.2,None,Clean,Delivered,3473,1,3
+2025-08-10 08:20:44,bob@example.org,it@company.com,Security Alert: Suspicious login detected,203.0.113.5,None,Clean,Delivered,252,0,2
+2025-08-05 09:15:07,bob@example.org,sarah@company.com,Project update,203.0.113.5,Spoofing,Suspicious,Blocked,2519,2,0
+2025-08-12 08:18:25,alice@example.com,john@company.com,Urgent: Account verification needed,203.0.113.9,Phishing,Malicious,Blocked,2897,0,0
+2025-08-03 14:26:55,alice@example.com,sarah@company.com,Project update,192.168.1.8,None,Clean,Delivered,934,5,0
+2025-08-02 03:27:58,mallory@evil.com,sarah@company.com,Project update,192.168.1.6,None,Clean,Delivered,4509,4,0
+2025-08-02 22:11:55,charlie@example.net,it@company.com,Project update,192.168.1.4,Spoofing,Suspicious,Blocked,1116,1,3
+2025-08-13 00:50:34,charlie@example.net,john@company.com,Security Alert: Suspicious login detected,203.0.113.7,None,Clean,Delivered,1335,2,3
+2025-08-12 18:15:03,bob@example.org,it@company.com,Urgent: Account verification needed,192.168.1.12,None,Clean,Delivered,843,2,3
+2025-08-10 05:29:49,alice@example.com,support@company.com,Project update,192.168.1.7,Spoofing,Suspicious,Quarantined,1165,0,3
+2025-08-13 14:06:48,spam@phish.com,it@company.com,Invoice attached,203.0.113.1,None,Clean,Delivered,4160,0,2
+2025-08-04 19:11:53,spam@phish.com,sarah@company.com,Meeting schedule,192.168.1.10,None,Clean,Delivered,4175,4,0
+2025-08-14 14:38:20,charlie@example.net,support@company.com,You've won a prize!,192.168.1.9,None,Clean,Delivered,1274,4,2
+2025-08-11 00:29:23,bob@example.org,it@company.com,Invoice attached,192.168.1.7,Spoofing,Suspicious,Blocked,2022,1,3
+2025-08-02 05:53:45,charlie@example.net,john@company.com,Security Alert: Suspicious login detected,192.168.1.10,None,Clean,Delivered,2424,4,3
+2025-08-11 00:36:50,mallory@evil.com,it@company.com,Urgent: Account verification needed,192.168.1.2,None,Clean,Delivered,1058,2,3
+2025-08-14 07:38:51,alice@example.com,john@company.com,Urgent: Account verification needed,203.0.113.9,None,Clean,Delivered,334,4,2
+2025-08-11 00:34:59,bob@example.org,it@company.com,Urgent: Account verification needed,192.168.1.10,None,Clean,Delivered,4007,4,2
+2025-08-11 06:32:55,mallory@evil.com,john@company.com,Monthly report,192.168.1.10,Spam,Suspicious,Quarantined,332,3,3
+2025-08-05 02:45:03,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.9,Phishing,Malicious,Quarantined,588,2,2
+2025-08-01 02:54:06,alice@example.com,support@company.com,Urgent: Account verification needed,192.168.1.10,None,Clean,Delivered,4725,4,1
+2025-08-08 03:06:16,alice@example.com,support@company.com,Invoice attached,192.168.1.8,None,Clean,Delivered,4617,4,2
+2025-08-10 06:51:12,alice@example.com,john@company.com,You've won a prize!,192.168.1.12,None,Clean,Delivered,2731,5,1
+2025-08-01 11:22:17,alice@example.com,john@company.com,Urgent: Account verification needed,192.168.1.4,Spoofing,Suspicious,Blocked,4761,2,0
+2025-08-10 14:26:18,charlie@example.net,sarah@company.com,Project update,192.168.1.19,Phishing,Malicious,Blocked,2253,3,2
+2025-08-11 05:05:50,bob@example.org,sarah@company.com,Invoice attached,192.168.1.4,None,Clean,Delivered,63,5,2
+2025-08-02 12:36:20,alice@example.com,john@company.com,Project update,192.168.1.2,None,Clean,Delivered,4657,1,1
+2025-08-06 03:48:52,mallory@evil.com,support@company.com,Monthly report,192.168.1.17,Spam,Suspicious,Blocked,2491,2,1
+2025-08-11 13:52:37,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.9,None,Clean,Delivered,4102,3,1
+2025-08-07 04:43:52,spam@phish.com,sarah@company.com,Invoice attached,192.168.1.10,Phishing,Malicious,Blocked,262,2,3
+2025-08-04 07:30:19,alice@example.com,it@company.com,Invoice attached,192.168.1.5,None,Clean,Delivered,4897,5,0
+2025-08-05 18:37:47,alice@example.com,support@company.com,Meeting schedule,192.168.1.7,None,Clean,Delivered,1154,4,2
+2025-08-05 14:35:30,charlie@example.net,support@company.com,Urgent: Account verification needed,192.168.1.1,Phishing,Malicious,Quarantined,1834,1,3
+2025-08-14 21:13:22,charlie@example.net,john@company.com,You've won a prize!,192.168.1.9,None,Clean,Delivered,2468,1,0
+2025-08-08 03:49:34,alice@example.com,john@company.com,Invoice attached,192.168.1.5,None,Clean,Delivered,3092,2,1
+2025-08-06 20:52:52,alice@example.com,john@company.com,You've won a prize!,192.168.1.2,None,Clean,Delivered,4957,5,1
+2025-08-01 21:45:56,mallory@evil.com,sarah@company.com,Security Alert: Suspicious login detected,203.0.113.5,None,Clean,Delivered,2700,2,0
+2025-08-06 03:15:28,bob@example.org,support@company.com,Urgent: Account verification needed,192.168.1.17,None,Clean,Delivered,1080,3,2
+2025-08-09 16:03:49,spam@phish.com,sarah@company.com,Project update,203.0.113.4,Malware,Malicious,Quarantined,4621,4,0
+2025-08-10 15:43:01,mallory@evil.com,it@company.com,Project update,203.0.113.6,None,Clean,Delivered,414,4,3
+2025-08-03 22:29:52,alice@example.com,sarah@company.com,Urgent: Account verification needed,203.0.113.2,None,Clean,Delivered,1515,4,1
+2025-08-05 22:45:33,alice@example.com,sarah@company.com,You've won a prize!,203.0.113.1,None,Clean,Delivered,1409,5,2
+2025-08-04 01:57:30,mallory@evil.com,john@company.com,Invoice attached,192.168.1.1,None,Clean,Delivered,1022,4,0
+2025-08-06 12:24:48,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.3,None,Clean,Delivered,4326,0,0
+2025-08-13 05:02:01,spam@phish.com,sarah@company.com,Project update,203.0.113.5,None,Clean,Delivered,1083,0,1
+2025-08-09 23:15:03,bob@example.org,john@company.com,Meeting schedule,192.168.1.4,None,Clean,Delivered,932,4,0
+2025-08-02 17:22:45,alice@example.com,it@company.com,You've won a prize!,192.168.1.14,None,Clean,Delivered,3327,2,1
+2025-08-06 03:01:51,alice@example.com,sarah@company.com,Invoice attached,192.168.1.17,None,Clean,Delivered,2149,0,3
+2025-08-05 20:49:39,charlie@example.net,it@company.com,You've won a prize!,192.168.1.2,None,Clean,Delivered,4657,0,0
+2025-08-04 15:13:46,alice@example.com,support@company.com,You've won a prize!,192.168.1.7,Spam,Suspicious,Quarantined,939,1,0
+2025-08-07 07:02:48,bob@example.org,support@company.com,Meeting schedule,192.168.1.17,Malware,Malicious,Quarantined,615,4,3
+2025-08-09 08:52:39,spam@phish.com,support@company.com,Invoice attached,192.168.1.13,None,Clean,Delivered,308,3,1
+2025-08-11 05:20:29,spam@phish.com,sarah@company.com,Meeting schedule,192.168.1.7,None,Clean,Delivered,4600,2,1
+2025-08-04 16:14:04,alice@example.com,john@company.com,Invoice attached,203.0.113.4,None,Clean,Delivered,1548,1,2
+2025-08-04 18:39:58,charlie@example.net,john@company.com,Invoice attached,203.0.113.4,Phishing,Malicious,Quarantined,457,3,1
+2025-08-04 17:11:03,bob@example.org,john@company.com,Monthly report,192.168.1.15,None,Clean,Delivered,972,4,2
+2025-08-01 20:51:49,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.1,None,Clean,Delivered,4950,5,3
+2025-08-14 05:44:44,charlie@example.net,support@company.com,Urgent: Account verification needed,192.168.1.14,None,Clean,Delivered,2780,1,3
+2025-08-04 15:04:08,alice@example.com,john@company.com,Meeting schedule,192.168.1.15,Spam,Suspicious,Blocked,2788,3,3
+2025-08-03 21:11:36,alice@example.com,support@company.com,Project update,192.168.1.14,None,Clean,Delivered,4293,5,1
+2025-08-12 17:15:38,charlie@example.net,it@company.com,Meeting schedule,203.0.113.7,None,Clean,Delivered,3432,2,2
+2025-08-02 19:18:02,alice@example.com,sarah@company.com,You've won a prize!,203.0.113.3,None,Clean,Delivered,4288,5,0
+2025-08-02 19:20:56,alice@example.com,sarah@company.com,Monthly report,203.0.113.8,None,Clean,Delivered,4212,2,1
+2025-08-04 17:13:50,bob@example.org,it@company.com,Urgent: Account verification needed,203.0.113.7,None,Clean,Delivered,1326,3,2
+2025-08-10 22:38:08,charlie@example.net,it@company.com,Monthly report,203.0.113.1,Spoofing,Suspicious,Quarantined,3869,1,0
+2025-08-06 05:19:33,bob@example.org,it@company.com,Invoice attached,192.168.1.15,Spam,Suspicious,Blocked,2885,4,1
+2025-08-04 18:02:33,charlie@example.net,support@company.com,Monthly report,192.168.1.2,None,Clean,Delivered,2285,2,2
+2025-08-14 11:57:12,charlie@example.net,john@company.com,Security Alert: Suspicious login detected,203.0.113.8,None,Clean,Delivered,4625,1,2
+2025-08-01 01:37:39,charlie@example.net,it@company.com,You've won a prize!,203.0.113.9,Spam,Suspicious,Quarantined,79,3,0
+2025-08-03 22:03:54,bob@example.org,support@company.com,Security Alert: Suspicious login detected,203.0.113.6,None,Clean,Delivered,2836,0,2
+2025-08-01 01:08:50,charlie@example.net,john@company.com,Urgent: Account verification needed,192.168.1.16,None,Clean,Delivered,1445,2,3
+2025-08-10 07:39:17,charlie@example.net,john@company.com,You've won a prize!,203.0.113.5,Spam,Suspicious,Quarantined,3329,2,1
+2025-08-08 22:29:05,spam@phish.com,support@company.com,Project update,192.168.1.11,Phishing,Malicious,Blocked,4256,3,1
+2025-08-05 19:52:37,charlie@example.net,sarah@company.com,Meeting schedule,192.168.1.13,None,Clean,Delivered,4122,3,0
+2025-08-09 04:15:38,bob@example.org,sarah@company.com,Monthly report,203.0.113.9,None,Clean,Delivered,601,1,2
+2025-08-01 15:18:30,mallory@evil.com,john@company.com,Project update,203.0.113.4,None,Clean,Delivered,262,0,2
+2025-08-01 18:42:30,charlie@example.net,sarah@company.com,You've won a prize!,203.0.113.4,None,Clean,Delivered,909,3,1
+2025-08-06 23:02:49,spam@phish.com,it@company.com,Invoice attached,203.0.113.2,Credential Harvesting,Malicious,Quarantined,356,2,2
+2025-08-13 17:16:01,alice@example.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.7,None,Clean,Delivered,497,3,3
+2025-08-10 03:33:26,alice@example.com,sarah@company.com,Invoice attached,192.168.1.9,Phishing,Malicious,Quarantined,1195,1,2
+2025-08-04 08:00:53,charlie@example.net,john@company.com,Security Alert: Suspicious login detected,192.168.1.18,None,Clean,Delivered,2079,5,2
+2025-08-06 16:22:48,mallory@evil.com,it@company.com,Project update,192.168.1.17,None,Clean,Delivered,2642,0,1
+2025-08-01 15:23:47,mallory@evil.com,sarah@company.com,You've won a prize!,203.0.113.2,None,Clean,Delivered,1848,1,0
+2025-08-08 18:14:02,mallory@evil.com,sarah@company.com,Meeting schedule,192.168.1.8,Credential Harvesting,Malicious,Blocked,2491,4,0
+2025-08-01 15:06:35,spam@phish.com,support@company.com,You've won a prize!,192.168.1.11,Spoofing,Suspicious,Quarantined,3780,3,0
+2025-08-03 18:51:17,spam@phish.com,it@company.com,Invoice attached,203.0.113.8,None,Clean,Delivered,4545,1,0
+2025-08-14 04:28:34,mallory@evil.com,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.1,Phishing,Malicious,Quarantined,4348,0,2
+2025-08-06 03:07:03,mallory@evil.com,john@company.com,Urgent: Account verification needed,192.168.1.15,None,Clean,Delivered,2587,2,0
+2025-08-04 14:55:03,alice@example.com,support@company.com,Urgent: Account verification needed,192.168.1.7,None,Clean,Delivered,2531,3,0
+2025-08-05 03:38:18,mallory@evil.com,support@company.com,Project update,192.168.1.5,None,Clean,Delivered,1039,5,1
+2025-08-06 22:13:33,alice@example.com,it@company.com,You've won a prize!,192.168.1.6,Credential Harvesting,Malicious,Quarantined,3172,2,3
+2025-08-02 18:23:17,spam@phish.com,it@company.com,You've won a prize!,192.168.1.4,Phishing,Malicious,Blocked,3458,4,0
+2025-08-11 01:02:21,bob@example.org,support@company.com,Urgent: Account verification needed,192.168.1.5,Spam,Suspicious,Blocked,3123,3,3
+2025-08-05 23:12:42,charlie@example.net,support@company.com,You've won a prize!,203.0.113.2,None,Clean,Delivered,4987,5,2
+2025-08-01 02:56:17,mallory@evil.com,it@company.com,Invoice attached,192.168.1.15,None,Clean,Delivered,2852,2,0
+2025-08-05 12:49:54,bob@example.org,john@company.com,Monthly report,192.168.1.16,None,Clean,Delivered,3845,4,3
+2025-08-09 03:47:01,spam@phish.com,support@company.com,Meeting schedule,203.0.113.4,None,Clean,Delivered,339,5,3
+2025-08-08 06:07:20,alice@example.com,sarah@company.com,Project update,192.168.1.10,None,Clean,Delivered,757,1,3
+2025-08-05 20:31:30,bob@example.org,it@company.com,Urgent: Account verification needed,192.168.1.17,None,Clean,Delivered,3650,0,1
+2025-08-01 10:08:56,bob@example.org,support@company.com,Urgent: Account verification needed,192.168.1.12,Malware,Malicious,Quarantined,886,3,1
+2025-08-05 05:56:41,bob@example.org,support@company.com,Meeting schedule,192.168.1.19,None,Clean,Delivered,4684,5,1
+2025-08-09 08:28:35,charlie@example.net,john@company.com,Meeting schedule,192.168.1.9,None,Clean,Delivered,4261,3,3
+2025-08-11 23:54:24,mallory@evil.com,sarah@company.com,Urgent: Account verification needed,192.168.1.10,None,Clean,Delivered,2852,0,1
+2025-08-01 15:56:06,bob@example.org,john@company.com,Project update,192.168.1.1,None,Clean,Delivered,3687,1,1
+2025-08-11 13:15:50,mallory@evil.com,john@company.com,Monthly report,203.0.113.7,Spam,Suspicious,Quarantined,329,1,0
+2025-08-04 19:29:05,bob@example.org,sarah@company.com,You've won a prize!,192.168.1.2,None,Clean,Delivered,1617,0,1
+2025-08-02 05:07:09,bob@example.org,sarah@company.com,You've won a prize!,192.168.1.5,Spoofing,Suspicious,Blocked,3239,3,2
+2025-08-09 09:39:36,charlie@example.net,john@company.com,Project update,192.168.1.13,None,Clean,Delivered,1296,3,0
+2025-08-12 15:38:58,spam@phish.com,john@company.com,Meeting schedule,192.168.1.5,Phishing,Malicious,Quarantined,4022,3,1
+2025-08-02 15:00:51,spam@phish.com,it@company.com,You've won a prize!,192.168.1.2,None,Clean,Delivered,4534,4,1
+2025-08-09 15:11:58,mallory@evil.com,john@company.com,Meeting schedule,203.0.113.5,None,Clean,Delivered,2766,0,3
+2025-08-12 16:50:41,spam@phish.com,it@company.com,You've won a prize!,192.168.1.11,None,Clean,Delivered,3927,1,3
+2025-08-06 08:17:45,bob@example.org,john@company.com,Urgent: Account verification needed,203.0.113.3,None,Clean,Delivered,1405,5,1
+2025-08-03 22:08:40,charlie@example.net,john@company.com,Monthly report,192.168.1.14,None,Clean,Delivered,3648,5,0
+2025-08-13 15:25:51,charlie@example.net,it@company.com,You've won a prize!,203.0.113.9,Spam,Suspicious,Quarantined,3902,3,0
+2025-08-09 22:18:09,bob@example.org,support@company.com,Invoice attached,192.168.1.15,Malware,Malicious,Blocked,1857,3,0
+2025-08-08 23:32:41,mallory@evil.com,john@company.com,Urgent: Account verification needed,203.0.113.8,None,Clean,Delivered,3886,5,1
+2025-08-10 01:18:00,alice@example.com,sarah@company.com,Security Alert: Suspicious login detected,203.0.113.4,None,Clean,Delivered,2851,2,2
+2025-08-11 16:13:08,alice@example.com,support@company.com,Monthly report,192.168.1.8,None,Clean,Delivered,2494,1,1
+2025-08-12 16:46:19,alice@example.com,sarah@company.com,Invoice attached,192.168.1.7,Spoofing,Suspicious,Blocked,1660,1,3
+2025-08-03 10:41:22,spam@phish.com,john@company.com,You've won a prize!,192.168.1.5,None,Clean,Delivered,1050,2,1
+2025-08-01 02:52:06,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.4,None,Clean,Delivered,1003,2,0
+2025-08-04 01:04:57,alice@example.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.10,None,Clean,Delivered,3979,4,3
+2025-08-06 10:41:33,bob@example.org,john@company.com,Security Alert: Suspicious login detected,192.168.1.18,Spam,Suspicious,Quarantined,2800,0,3
+2025-08-10 21:58:51,charlie@example.net,sarah@company.com,Meeting schedule,203.0.113.3,None,Clean,Delivered,1408,5,0
+2025-08-14 10:59:39,alice@example.com,it@company.com,Invoice attached,203.0.113.8,Phishing,Malicious,Quarantined,2016,3,1
+2025-08-03 05:12:06,bob@example.org,john@company.com,Invoice attached,203.0.113.1,None,Clean,Delivered,392,2,1
+2025-08-03 10:27:54,spam@phish.com,sarah@company.com,Meeting schedule,203.0.113.7,None,Clean,Delivered,1951,3,3
+2025-08-09 15:27:07,mallory@evil.com,it@company.com,You've won a prize!,192.168.1.15,None,Clean,Delivered,4944,5,0
+2025-08-06 13:12:56,charlie@example.net,john@company.com,You've won a prize!,203.0.113.3,None,Clean,Delivered,1795,1,1
+2025-08-04 12:01:41,alice@example.com,sarah@company.com,Project update,203.0.113.8,None,Clean,Delivered,182,1,3
+2025-08-04 13:39:21,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.1,None,Clean,Delivered,860,4,1
+2025-08-03 02:11:16,spam@phish.com,it@company.com,Invoice attached,192.168.1.11,None,Clean,Delivered,3510,1,0
+2025-08-02 08:55:33,alice@example.com,support@company.com,Monthly report,203.0.113.8,None,Clean,Delivered,412,4,1
+2025-08-07 08:13:01,charlie@example.net,it@company.com,You've won a prize!,203.0.113.7,Phishing,Malicious,Blocked,4621,3,2
+2025-08-03 05:46:51,alice@example.com,sarah@company.com,Invoice attached,203.0.113.8,Malware,Malicious,Quarantined,1127,2,3
+2025-08-02 13:33:20,spam@phish.com,john@company.com,Meeting schedule,192.168.1.1,None,Clean,Delivered,1992,1,0
+2025-08-09 17:45:50,spam@phish.com,sarah@company.com,Project update,203.0.113.1,None,Clean,Delivered,1113,4,2
+2025-08-14 10:20:17,spam@phish.com,sarah@company.com,You've won a prize!,192.168.1.16,None,Clean,Delivered,4021,5,2
+2025-08-04 22:09:57,spam@phish.com,it@company.com,Meeting schedule,203.0.113.2,None,Clean,Delivered,2178,0,1
+2025-08-07 03:01:41,spam@phish.com,it@company.com,Urgent: Account verification needed,192.168.1.19,None,Clean,Delivered,1327,5,1
+2025-08-02 08:59:44,bob@example.org,sarah@company.com,Urgent: Account verification needed,192.168.1.7,Spoofing,Suspicious,Blocked,3400,0,3
+2025-08-14 05:15:46,charlie@example.net,john@company.com,Meeting schedule,192.168.1.13,Spam,Suspicious,Blocked,648,0,3
+2025-08-12 10:02:27,mallory@evil.com,support@company.com,Project update,192.168.1.6,None,Clean,Delivered,4573,2,3
+2025-08-13 22:01:04,alice@example.com,john@company.com,Security Alert: Suspicious login detected,203.0.113.3,None,Clean,Delivered,2598,3,2
+2025-08-03 07:14:50,bob@example.org,it@company.com,Urgent: Account verification needed,203.0.113.2,None,Clean,Delivered,1032,3,2
+2025-08-06 05:00:35,spam@phish.com,it@company.com,You've won a prize!,203.0.113.2,None,Clean,Delivered,617,0,2
+2025-08-08 07:19:37,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,203.0.113.6,None,Clean,Delivered,554,3,0
+2025-08-14 13:40:53,spam@phish.com,it@company.com,Meeting schedule,192.168.1.18,None,Clean,Delivered,2802,5,3
+2025-08-14 20:28:26,charlie@example.net,john@company.com,Meeting schedule,192.168.1.5,None,Clean,Delivered,4724,4,2
+2025-08-03 22:35:36,charlie@example.net,sarah@company.com,You've won a prize!,203.0.113.4,None,Clean,Delivered,2620,0,1
+2025-08-05 07:36:34,alice@example.com,it@company.com,Urgent: Account verification needed,192.168.1.2,None,Clean,Delivered,3479,4,0
+2025-08-02 02:28:09,bob@example.org,support@company.com,Monthly report,192.168.1.15,None,Clean,Delivered,645,5,0
+2025-08-04 18:29:32,alice@example.com,john@company.com,Project update,192.168.1.17,Malware,Malicious,Blocked,4584,3,3
+2025-08-06 22:00:38,mallory@evil.com,sarah@company.com,Project update,192.168.1.15,Phishing,Malicious,Quarantined,2753,4,3
+2025-08-13 23:01:18,bob@example.org,john@company.com,Security Alert: Suspicious login detected,192.168.1.16,Phishing,Malicious,Quarantined,1787,3,1
+2025-08-06 09:33:34,charlie@example.net,it@company.com,You've won a prize!,192.168.1.11,None,Clean,Delivered,2221,3,0
+2025-08-04 19:55:41,spam@phish.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.12,None,Clean,Delivered,4912,2,0
+2025-08-01 11:11:15,charlie@example.net,it@company.com,Meeting schedule,192.168.1.2,None,Clean,Delivered,647,3,0
+2025-08-10 17:50:51,bob@example.org,support@company.com,You've won a prize!,192.168.1.5,None,Clean,Delivered,214,4,3
+2025-08-08 20:16:52,bob@example.org,support@company.com,Urgent: Account verification needed,192.168.1.13,Spam,Suspicious,Blocked,377,4,0
+2025-08-08 13:05:32,charlie@example.net,sarah@company.com,Monthly report,192.168.1.7,None,Clean,Delivered,4709,4,3
+2025-08-12 21:25:48,charlie@example.net,john@company.com,Meeting schedule,192.168.1.11,Spoofing,Suspicious,Blocked,3372,2,1
+2025-08-05 12:10:03,spam@phish.com,it@company.com,Monthly report,192.168.1.9,None,Clean,Delivered,231,0,2
+2025-08-02 04:00:48,bob@example.org,it@company.com,Security Alert: Suspicious login detected,192.168.1.4,Phishing,Malicious,Blocked,293,4,2
+2025-08-05 10:44:28,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.13,None,Clean,Delivered,365,1,2
+2025-08-03 03:59:34,mallory@evil.com,sarah@company.com,You've won a prize!,192.168.1.7,None,Clean,Delivered,2185,3,3
+2025-08-08 02:33:19,bob@example.org,john@company.com,Meeting schedule,203.0.113.2,None,Clean,Delivered,3881,1,2
+2025-08-03 01:47:49,mallory@evil.com,john@company.com,You've won a prize!,203.0.113.6,None,Clean,Delivered,3346,4,0
+2025-08-10 05:52:02,alice@example.com,it@company.com,You've won a prize!,203.0.113.8,None,Clean,Delivered,3799,3,1
+2025-08-04 05:59:35,charlie@example.net,sarah@company.com,Monthly report,203.0.113.4,Credential Harvesting,Malicious,Blocked,2757,3,2
+2025-08-14 04:05:30,bob@example.org,support@company.com,You've won a prize!,192.168.1.14,None,Clean,Delivered,3948,3,3
+2025-08-03 00:48:59,bob@example.org,john@company.com,Security Alert: Suspicious login detected,203.0.113.9,None,Clean,Delivered,3955,0,2
+2025-08-10 20:38:18,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.17,Malware,Malicious,Quarantined,4521,0,2
+2025-08-08 19:34:48,charlie@example.net,john@company.com,Urgent: Account verification needed,192.168.1.18,None,Clean,Delivered,4580,4,0
+2025-08-12 20:08:40,mallory@evil.com,it@company.com,Project update,192.168.1.1,None,Clean,Delivered,3591,5,2
+2025-08-03 06:39:20,alice@example.com,sarah@company.com,You've won a prize!,203.0.113.1,None,Clean,Delivered,4119,1,1
+2025-08-01 15:36:40,spam@phish.com,sarah@company.com,Invoice attached,203.0.113.6,None,Clean,Delivered,2779,1,0
+2025-08-10 09:32:56,spam@phish.com,sarah@company.com,Urgent: Account verification needed,192.168.1.7,Malware,Malicious,Blocked,2661,5,3
+2025-08-03 04:18:04,bob@example.org,it@company.com,Invoice attached,203.0.113.1,None,Clean,Delivered,1764,2,1
+2025-08-02 01:53:47,bob@example.org,it@company.com,Project update,203.0.113.8,Phishing,Malicious,Blocked,1904,4,3
+2025-08-12 20:33:28,mallory@evil.com,john@company.com,Project update,203.0.113.5,None,Clean,Delivered,2885,0,2
+2025-08-10 07:18:49,mallory@evil.com,john@company.com,Invoice attached,192.168.1.2,None,Clean,Delivered,1122,2,0
+2025-08-05 05:23:54,charlie@example.net,sarah@company.com,Meeting schedule,192.168.1.10,Phishing,Malicious,Quarantined,4252,5,1
+2025-08-09 05:38:51,mallory@evil.com,sarah@company.com,Urgent: Account verification needed,192.168.1.12,None,Clean,Delivered,464,5,0
+2025-08-08 19:42:18,mallory@evil.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.12,Spam,Suspicious,Blocked,505,0,0
+2025-08-06 12:16:11,spam@phish.com,sarah@company.com,You've won a prize!,203.0.113.9,None,Clean,Delivered,335,1,2
+2025-08-05 13:22:22,spam@phish.com,john@company.com,You've won a prize!,203.0.113.4,None,Clean,Delivered,2362,5,1
+2025-08-07 10:52:33,mallory@evil.com,john@company.com,Meeting schedule,203.0.113.1,None,Clean,Delivered,3498,1,2
+2025-08-04 20:23:15,bob@example.org,sarah@company.com,Project update,203.0.113.1,None,Clean,Delivered,630,1,0
+2025-08-08 21:27:40,spam@phish.com,it@company.com,You've won a prize!,203.0.113.6,None,Clean,Delivered,1469,4,3
+2025-08-04 20:33:26,spam@phish.com,it@company.com,You've won a prize!,192.168.1.10,None,Clean,Delivered,300,2,0
+2025-08-09 09:34:15,alice@example.com,sarah@company.com,Invoice attached,192.168.1.6,None,Clean,Delivered,1050,4,2
+2025-08-03 02:52:27,bob@example.org,sarah@company.com,Urgent: Account verification needed,192.168.1.3,None,Clean,Delivered,3335,5,3
+2025-08-02 10:27:55,bob@example.org,support@company.com,Invoice attached,203.0.113.2,None,Clean,Delivered,3612,1,0
+2025-08-14 19:30:51,charlie@example.net,support@company.com,Monthly report,192.168.1.18,None,Clean,Delivered,2988,2,1
+2025-08-05 20:38:20,charlie@example.net,it@company.com,Monthly report,192.168.1.1,None,Clean,Delivered,1858,0,1
+2025-08-13 09:02:21,mallory@evil.com,support@company.com,Project update,192.168.1.9,None,Clean,Delivered,1360,4,0
+2025-08-02 04:50:11,alice@example.com,sarah@company.com,Urgent: Account verification needed,203.0.113.7,None,Clean,Delivered,1072,2,0
+2025-08-04 03:08:06,alice@example.com,sarah@company.com,Monthly report,192.168.1.17,None,Clean,Delivered,467,2,1
+2025-08-04 11:13:28,spam@phish.com,support@company.com,You've won a prize!,192.168.1.15,None,Clean,Delivered,31,2,2
+2025-08-13 11:17:55,spam@phish.com,sarah@company.com,Project update,192.168.1.7,Credential Harvesting,Malicious,Quarantined,3170,3,0
+2025-08-10 02:33:02,alice@example.com,it@company.com,Invoice attached,192.168.1.5,None,Clean,Delivered,2290,2,0
+2025-08-12 23:51:37,alice@example.com,john@company.com,Monthly report,203.0.113.3,None,Clean,Delivered,4514,2,2
+2025-08-01 20:49:22,spam@phish.com,john@company.com,Monthly report,192.168.1.5,None,Clean,Delivered,1241,1,3
+2025-08-07 08:39:22,charlie@example.net,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.11,None,Clean,Delivered,3877,3,1
+2025-08-06 01:58:28,alice@example.com,sarah@company.com,Monthly report,192.168.1.11,None,Clean,Delivered,1165,4,0
+2025-08-08 04:14:53,mallory@evil.com,sarah@company.com,Invoice attached,203.0.113.2,None,Clean,Delivered,1515,5,0
+2025-08-10 14:14:50,spam@phish.com,john@company.com,Monthly report,203.0.113.8,Phishing,Malicious,Quarantined,3730,4,2
+2025-08-06 19:46:56,bob@example.org,support@company.com,You've won a prize!,192.168.1.17,None,Clean,Delivered,3449,1,1
+2025-08-14 10:39:30,mallory@evil.com,support@company.com,Meeting schedule,203.0.113.7,None,Clean,Delivered,748,1,3
+2025-08-06 14:10:31,mallory@evil.com,support@company.com,Project update,203.0.113.3,None,Clean,Delivered,2731,1,0
+2025-08-06 15:10:07,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.13,None,Clean,Delivered,1709,0,2
+2025-08-05 05:21:16,mallory@evil.com,sarah@company.com,Monthly report,203.0.113.5,None,Clean,Delivered,387,1,0
+2025-08-12 22:01:52,spam@phish.com,sarah@company.com,Monthly report,192.168.1.12,None,Clean,Delivered,2535,2,2
+2025-08-06 07:57:03,charlie@example.net,support@company.com,Monthly report,192.168.1.11,None,Clean,Delivered,4782,3,0
+2025-08-13 07:58:09,alice@example.com,support@company.com,Monthly report,203.0.113.7,Phishing,Malicious,Blocked,3062,5,1
+2025-08-01 19:44:32,alice@example.com,sarah@company.com,Invoice attached,192.168.1.13,Phishing,Malicious,Blocked,4171,0,0
+2025-08-07 01:26:03,mallory@evil.com,it@company.com,Meeting schedule,203.0.113.5,None,Clean,Delivered,4215,3,2
+2025-08-14 10:42:55,bob@example.org,support@company.com,Invoice attached,192.168.1.16,None,Clean,Delivered,3070,3,2
+2025-08-07 23:09:42,spam@phish.com,support@company.com,Project update,192.168.1.11,None,Clean,Delivered,3024,4,3
+2025-08-08 22:50:59,mallory@evil.com,john@company.com,Invoice attached,192.168.1.17,Spam,Suspicious,Quarantined,1680,3,3
+2025-08-12 17:04:49,bob@example.org,john@company.com,Urgent: Account verification needed,192.168.1.11,None,Clean,Delivered,2676,1,1
+2025-08-07 00:48:06,mallory@evil.com,sarah@company.com,Project update,192.168.1.19,None,Clean,Delivered,981,3,3
+2025-08-06 13:53:03,spam@phish.com,sarah@company.com,You've won a prize!,192.168.1.14,Credential Harvesting,Malicious,Quarantined,1151,1,1
+2025-08-12 12:56:25,mallory@evil.com,it@company.com,Meeting schedule,192.168.1.2,None,Clean,Delivered,222,2,1
+2025-08-08 03:41:03,mallory@evil.com,support@company.com,You've won a prize!,192.168.1.15,None,Clean,Delivered,2141,1,2
+2025-08-07 04:09:13,alice@example.com,john@company.com,Meeting schedule,192.168.1.3,Phishing,Malicious,Blocked,2885,1,3
+2025-08-12 14:12:01,alice@example.com,john@company.com,Monthly report,192.168.1.6,None,Clean,Delivered,2462,0,0
+2025-08-12 22:14:00,alice@example.com,it@company.com,Monthly report,203.0.113.8,None,Clean,Delivered,4239,0,0
+2025-08-13 20:03:09,alice@example.com,it@company.com,You've won a prize!,192.168.1.12,Spoofing,Suspicious,Quarantined,3858,4,1
+2025-08-05 22:07:51,mallory@evil.com,sarah@company.com,Invoice attached,192.168.1.10,None,Clean,Delivered,4654,2,1
+2025-08-03 05:33:19,bob@example.org,john@company.com,Urgent: Account verification needed,192.168.1.15,None,Clean,Delivered,1941,2,1
+2025-08-04 15:58:08,charlie@example.net,john@company.com,Meeting schedule,192.168.1.2,None,Clean,Delivered,857,3,1
+2025-08-02 02:28:45,alice@example.com,support@company.com,Monthly report,192.168.1.19,None,Clean,Delivered,2649,4,3
+2025-08-07 10:28:29,charlie@example.net,john@company.com,Urgent: Account verification needed,192.168.1.8,None,Clean,Delivered,2061,0,0
+2025-08-12 21:48:52,bob@example.org,it@company.com,Monthly report,203.0.113.9,None,Clean,Delivered,2172,3,1
+2025-08-05 20:15:24,bob@example.org,it@company.com,Meeting schedule,203.0.113.1,None,Clean,Delivered,3520,5,0
+2025-08-07 15:31:17,spam@phish.com,support@company.com,Invoice attached,192.168.1.19,Credential Harvesting,Malicious,Blocked,4615,3,2
+2025-08-13 09:01:34,spam@phish.com,support@company.com,Project update,192.168.1.8,None,Clean,Delivered,1038,4,3
+2025-08-10 11:14:09,spam@phish.com,support@company.com,Invoice attached,192.168.1.2,None,Clean,Delivered,2365,4,3
+2025-08-01 21:51:16,charlie@example.net,sarah@company.com,Invoice attached,192.168.1.17,Phishing,Malicious,Blocked,538,2,3
+2025-08-13 23:22:01,alice@example.com,sarah@company.com,Urgent: Account verification needed,192.168.1.18,None,Clean,Delivered,208,1,3
+2025-08-02 06:22:24,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.6,None,Clean,Delivered,2336,2,0
+2025-08-06 23:55:13,spam@phish.com,john@company.com,Meeting schedule,192.168.1.16,Phishing,Malicious,Quarantined,5000,5,1
+2025-08-10 21:29:17,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.15,Malware,Malicious,Blocked,3760,0,2
+2025-08-04 06:41:37,bob@example.org,john@company.com,Project update,192.168.1.7,None,Clean,Delivered,296,5,0
+2025-08-06 17:46:39,alice@example.com,support@company.com,You've won a prize!,192.168.1.8,None,Clean,Delivered,1434,2,0
+2025-08-07 11:47:30,bob@example.org,it@company.com,Monthly report,192.168.1.19,None,Clean,Delivered,1822,4,2
+2025-08-09 20:29:34,mallory@evil.com,support@company.com,Urgent: Account verification needed,203.0.113.2,None,Clean,Delivered,2377,1,1
+2025-08-10 08:38:26,alice@example.com,sarah@company.com,Meeting schedule,203.0.113.9,None,Clean,Delivered,2429,5,1
+2025-08-14 14:05:12,alice@example.com,john@company.com,Urgent: Account verification needed,192.168.1.10,None,Clean,Delivered,4074,1,1
+2025-08-01 04:17:56,mallory@evil.com,support@company.com,Meeting schedule,192.168.1.14,Malware,Malicious,Quarantined,2592,3,2
+2025-08-10 03:46:25,mallory@evil.com,it@company.com,Security Alert: Suspicious login detected,203.0.113.2,Spoofing,Suspicious,Quarantined,3464,1,2
+2025-08-08 02:02:37,mallory@evil.com,support@company.com,Urgent: Account verification needed,203.0.113.3,None,Clean,Delivered,809,0,2
+2025-08-01 13:37:08,charlie@example.net,support@company.com,You've won a prize!,203.0.113.8,Phishing,Malicious,Quarantined,1346,2,2
+2025-08-07 04:38:53,spam@phish.com,support@company.com,Urgent: Account verification needed,203.0.113.5,Phishing,Malicious,Quarantined,212,4,0
+2025-08-01 11:27:01,spam@phish.com,support@company.com,Monthly report,192.168.1.4,None,Clean,Delivered,833,1,3
+2025-08-12 02:37:25,bob@example.org,john@company.com,Project update,203.0.113.3,None,Clean,Delivered,1144,4,1
+2025-08-06 10:16:43,spam@phish.com,sarah@company.com,You've won a prize!,203.0.113.7,None,Clean,Delivered,2302,2,3
+2025-08-08 01:51:44,mallory@evil.com,john@company.com,You've won a prize!,192.168.1.17,None,Clean,Delivered,2503,1,0
+2025-08-08 19:12:33,charlie@example.net,john@company.com,Invoice attached,192.168.1.13,Spoofing,Suspicious,Quarantined,497,3,0
+2025-08-08 14:48:02,mallory@evil.com,support@company.com,Meeting schedule,192.168.1.5,None,Clean,Delivered,1124,2,0
+2025-08-11 05:09:21,mallory@evil.com,it@company.com,Project update,203.0.113.3,None,Clean,Delivered,2110,1,2
+2025-08-12 06:57:37,spam@phish.com,john@company.com,You've won a prize!,192.168.1.16,None,Clean,Delivered,4208,4,2
+2025-08-13 15:43:50,spam@phish.com,support@company.com,Meeting schedule,192.168.1.8,None,Clean,Delivered,1574,0,0
+2025-08-03 18:44:20,alice@example.com,it@company.com,Urgent: Account verification needed,192.168.1.11,None,Clean,Delivered,2494,1,2
+2025-08-09 21:29:27,spam@phish.com,it@company.com,Invoice attached,203.0.113.9,Credential Harvesting,Malicious,Blocked,897,4,1
+2025-08-01 18:33:30,bob@example.org,john@company.com,Project update,192.168.1.13,Spoofing,Suspicious,Quarantined,183,1,3
+2025-08-09 15:51:42,alice@example.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.9,None,Clean,Delivered,236,5,2
+2025-08-09 05:15:03,bob@example.org,john@company.com,Meeting schedule,192.168.1.18,Spam,Suspicious,Blocked,4705,3,0
+2025-08-13 22:30:28,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.1,None,Clean,Delivered,3794,1,1
+2025-08-11 06:18:32,spam@phish.com,sarah@company.com,Urgent: Account verification needed,192.168.1.4,None,Clean,Delivered,3685,1,2
+2025-08-06 19:46:29,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.16,Spam,Suspicious,Blocked,2760,0,0
+2025-08-09 16:27:20,spam@phish.com,john@company.com,Invoice attached,203.0.113.8,Spam,Suspicious,Quarantined,2651,2,0
+2025-08-05 10:22:43,mallory@evil.com,it@company.com,Project update,203.0.113.5,None,Clean,Delivered,1378,1,0
+2025-08-09 00:07:09,charlie@example.net,sarah@company.com,Monthly report,192.168.1.5,None,Clean,Delivered,2819,4,3
+2025-08-10 06:40:23,bob@example.org,sarah@company.com,You've won a prize!,203.0.113.8,None,Clean,Delivered,2846,1,1
+2025-08-08 15:10:37,charlie@example.net,it@company.com,Meeting schedule,192.168.1.6,Spam,Suspicious,Blocked,3310,3,3
+2025-08-13 16:36:49,mallory@evil.com,it@company.com,Urgent: Account verification needed,192.168.1.3,None,Clean,Delivered,908,3,3
+2025-08-05 08:05:14,mallory@evil.com,it@company.com,Invoice attached,192.168.1.2,None,Clean,Delivered,2271,0,3
+2025-08-06 23:47:04,mallory@evil.com,support@company.com,Meeting schedule,192.168.1.2,None,Clean,Delivered,548,1,2
+2025-08-03 00:56:51,alice@example.com,it@company.com,Monthly report,192.168.1.19,Phishing,Malicious,Blocked,509,2,0
+2025-08-11 19:11:11,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,203.0.113.9,None,Clean,Delivered,2582,0,2
+2025-08-07 13:48:10,alice@example.com,it@company.com,You've won a prize!,203.0.113.5,None,Clean,Delivered,4309,4,1
+2025-08-06 03:51:54,mallory@evil.com,sarah@company.com,Invoice attached,203.0.113.6,Spam,Suspicious,Blocked,4940,1,3
+2025-08-07 09:31:22,charlie@example.net,support@company.com,Invoice attached,192.168.1.19,None,Clean,Delivered,1872,3,2
+2025-08-05 12:14:42,mallory@evil.com,support@company.com,Invoice attached,192.168.1.12,Spam,Suspicious,Blocked,1608,5,2
+2025-08-02 12:18:57,mallory@evil.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.18,None,Clean,Delivered,1529,2,1
+2025-08-14 10:07:22,mallory@evil.com,john@company.com,Invoice attached,192.168.1.14,None,Clean,Delivered,385,2,3
+2025-08-01 18:31:44,bob@example.org,john@company.com,Project update,192.168.1.16,Spoofing,Suspicious,Quarantined,3366,5,0
+2025-08-09 09:44:10,alice@example.com,sarah@company.com,Meeting schedule,203.0.113.6,None,Clean,Delivered,2326,0,1
+2025-08-12 02:58:26,bob@example.org,sarah@company.com,Project update,203.0.113.4,None,Clean,Delivered,157,0,2
+2025-08-13 07:01:15,bob@example.org,support@company.com,Monthly report,192.168.1.13,None,Clean,Delivered,3181,0,0
+2025-08-11 10:39:30,charlie@example.net,sarah@company.com,Security Alert: Suspicious login detected,203.0.113.6,Phishing,Malicious,Blocked,4259,3,3
+2025-08-13 22:14:47,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.6,None,Clean,Delivered,3005,4,0
+2025-08-07 10:28:08,alice@example.com,sarah@company.com,Monthly report,192.168.1.14,Phishing,Malicious,Blocked,86,4,2
+2025-08-05 03:35:10,charlie@example.net,it@company.com,Project update,203.0.113.7,None,Clean,Delivered,1247,0,1
+2025-08-03 08:37:14,alice@example.com,it@company.com,Meeting schedule,192.168.1.14,Phishing,Malicious,Quarantined,4184,1,3
+2025-08-02 19:01:42,alice@example.com,support@company.com,You've won a prize!,203.0.113.8,Spam,Suspicious,Quarantined,4308,2,2
+2025-08-13 18:07:57,alice@example.com,it@company.com,Invoice attached,192.168.1.15,Malware,Malicious,Quarantined,241,0,2
+2025-08-04 23:17:33,charlie@example.net,support@company.com,Meeting schedule,192.168.1.4,None,Clean,Delivered,3221,1,3
+2025-08-10 17:08:03,charlie@example.net,john@company.com,Meeting schedule,203.0.113.4,None,Clean,Delivered,4450,1,1
+2025-08-03 18:33:26,alice@example.com,john@company.com,Meeting schedule,203.0.113.5,None,Clean,Delivered,248,4,0
+2025-08-01 05:05:41,bob@example.org,sarah@company.com,You've won a prize!,192.168.1.16,None,Clean,Delivered,4072,3,3
+2025-08-12 18:03:25,charlie@example.net,support@company.com,Meeting schedule,203.0.113.6,Spam,Suspicious,Blocked,4379,3,2
+2025-08-09 23:20:40,bob@example.org,john@company.com,Monthly report,203.0.113.7,None,Clean,Delivered,1125,1,2
+2025-08-11 19:46:24,alice@example.com,it@company.com,Project update,192.168.1.1,None,Clean,Delivered,2643,0,0
+2025-08-10 04:30:37,bob@example.org,john@company.com,Project update,192.168.1.5,Spam,Suspicious,Quarantined,1290,2,3
+2025-08-09 19:39:33,mallory@evil.com,it@company.com,Monthly report,192.168.1.5,None,Clean,Delivered,2925,0,3
+2025-08-05 20:02:30,charlie@example.net,it@company.com,Security Alert: Suspicious login detected,203.0.113.3,None,Clean,Delivered,3371,4,2
+2025-08-13 21:12:46,bob@example.org,support@company.com,Project update,192.168.1.17,Phishing,Malicious,Quarantined,3684,3,2
+2025-08-02 06:35:54,bob@example.org,it@company.com,Urgent: Account verification needed,192.168.1.11,None,Clean,Delivered,495,5,1
+2025-08-05 13:21:02,bob@example.org,support@company.com,Project update,192.168.1.19,None,Clean,Delivered,3104,2,0
+2025-08-14 23:20:54,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.10,None,Clean,Delivered,3004,1,2
+2025-08-09 08:09:21,charlie@example.net,it@company.com,Invoice attached,192.168.1.18,None,Clean,Delivered,4542,4,1
+2025-08-07 06:54:09,alice@example.com,support@company.com,Security Alert: Suspicious login detected,203.0.113.6,None,Clean,Delivered,809,2,2
+2025-08-12 07:07:02,alice@example.com,john@company.com,Project update,192.168.1.4,Phishing,Malicious,Quarantined,4265,4,0
+2025-08-12 10:33:08,charlie@example.net,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.2,None,Clean,Delivered,3023,4,0
+2025-08-12 05:10:05,bob@example.org,john@company.com,Meeting schedule,203.0.113.6,None,Clean,Delivered,1717,1,1
+2025-08-02 10:52:05,bob@example.org,john@company.com,Urgent: Account verification needed,192.168.1.6,None,Clean,Delivered,3288,2,0
+2025-08-09 21:13:52,mallory@evil.com,support@company.com,Invoice attached,203.0.113.5,Spoofing,Suspicious,Quarantined,103,1,1
+2025-08-13 00:29:30,spam@phish.com,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.4,None,Clean,Delivered,1634,0,3
+2025-08-11 10:09:56,mallory@evil.com,support@company.com,Monthly report,192.168.1.6,Spoofing,Suspicious,Quarantined,33,0,3
+2025-08-06 16:55:58,mallory@evil.com,support@company.com,Invoice attached,192.168.1.19,Phishing,Malicious,Blocked,4571,2,2
+2025-08-06 10:17:59,alice@example.com,support@company.com,Urgent: Account verification needed,192.168.1.8,None,Clean,Delivered,1676,0,1
+2025-08-03 02:27:49,bob@example.org,john@company.com,Urgent: Account verification needed,192.168.1.4,None,Clean,Delivered,1885,4,2
+2025-08-13 05:44:11,charlie@example.net,john@company.com,Project update,203.0.113.7,Malware,Malicious,Blocked,1725,5,3
+2025-08-09 16:47:46,alice@example.com,sarah@company.com,Invoice attached,192.168.1.18,Spoofing,Suspicious,Blocked,4002,2,1
+2025-08-06 18:57:56,alice@example.com,john@company.com,Project update,203.0.113.8,None,Clean,Delivered,1219,4,2
+2025-08-06 08:23:15,bob@example.org,john@company.com,Invoice attached,192.168.1.6,None,Clean,Delivered,3391,4,1
+2025-08-08 08:03:36,spam@phish.com,john@company.com,You've won a prize!,203.0.113.7,None,Clean,Delivered,774,2,0
+2025-08-05 08:59:21,bob@example.org,support@company.com,Monthly report,192.168.1.14,Credential Harvesting,Malicious,Quarantined,4865,3,3
+2025-08-02 00:46:04,mallory@evil.com,john@company.com,You've won a prize!,192.168.1.5,Malware,Malicious,Blocked,4730,1,2
+2025-08-06 02:28:30,bob@example.org,sarah@company.com,Invoice attached,192.168.1.17,None,Clean,Delivered,1067,3,1
+2025-08-14 02:36:48,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.13,None,Clean,Delivered,3968,1,3
+2025-08-10 08:13:23,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,203.0.113.9,Malware,Malicious,Blocked,4660,3,1
+2025-08-03 07:10:26,mallory@evil.com,john@company.com,Invoice attached,203.0.113.4,Phishing,Malicious,Blocked,2817,1,2
+2025-08-05 08:40:12,spam@phish.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.12,None,Clean,Delivered,924,4,3
+2025-08-07 17:39:30,charlie@example.net,john@company.com,Monthly report,192.168.1.10,None,Clean,Delivered,1157,5,0
+2025-08-01 13:20:35,spam@phish.com,sarah@company.com,Meeting schedule,192.168.1.12,None,Clean,Delivered,2371,3,1
+2025-08-12 21:11:36,bob@example.org,sarah@company.com,Invoice attached,192.168.1.4,None,Clean,Delivered,4805,4,1
+2025-08-05 11:21:40,bob@example.org,it@company.com,Meeting schedule,192.168.1.6,None,Clean,Delivered,3336,5,0
+2025-08-03 23:42:02,charlie@example.net,john@company.com,You've won a prize!,203.0.113.1,Phishing,Malicious,Blocked,827,5,3
+2025-08-09 10:34:03,alice@example.com,it@company.com,You've won a prize!,192.168.1.5,None,Clean,Delivered,3753,1,0
+2025-08-14 13:29:09,charlie@example.net,support@company.com,Invoice attached,192.168.1.14,None,Clean,Delivered,3108,3,3
+2025-08-09 13:57:18,charlie@example.net,sarah@company.com,Urgent: Account verification needed,192.168.1.7,None,Clean,Delivered,4560,5,2
+2025-08-14 15:03:03,mallory@evil.com,it@company.com,Security Alert: Suspicious login detected,203.0.113.9,None,Clean,Delivered,4534,3,3
+2025-08-08 03:08:46,charlie@example.net,it@company.com,Invoice attached,192.168.1.1,Phishing,Malicious,Quarantined,2136,1,0
+2025-08-14 08:16:42,mallory@evil.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.13,None,Clean,Delivered,4182,4,2
+2025-08-01 05:40:38,bob@example.org,it@company.com,Security Alert: Suspicious login detected,192.168.1.6,None,Clean,Delivered,3938,5,2
+2025-08-13 06:26:06,spam@phish.com,sarah@company.com,You've won a prize!,192.168.1.19,Malware,Malicious,Blocked,4552,3,1
+2025-08-12 05:18:43,charlie@example.net,support@company.com,Project update,192.168.1.18,Phishing,Malicious,Blocked,2681,4,2
+2025-08-05 18:57:20,bob@example.org,sarah@company.com,Project update,192.168.1.3,None,Clean,Delivered,4479,4,2
+2025-08-06 21:26:55,charlie@example.net,sarah@company.com,Invoice attached,203.0.113.2,None,Clean,Delivered,2011,2,3
+2025-08-06 22:59:44,alice@example.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.3,Phishing,Malicious,Blocked,1424,0,1
+2025-08-13 00:05:58,charlie@example.net,support@company.com,You've won a prize!,192.168.1.18,None,Clean,Delivered,3879,2,0
+2025-08-13 18:43:59,charlie@example.net,it@company.com,Meeting schedule,203.0.113.7,None,Clean,Delivered,3679,1,0
+2025-08-02 18:16:15,alice@example.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.9,None,Clean,Delivered,665,2,0
+2025-08-10 09:00:09,bob@example.org,support@company.com,Monthly report,192.168.1.9,None,Clean,Delivered,2480,4,1
+2025-08-05 00:07:46,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.9,None,Clean,Delivered,4223,0,0
+2025-08-02 12:27:27,spam@phish.com,john@company.com,You've won a prize!,192.168.1.16,None,Clean,Delivered,2646,1,2
+2025-08-02 19:17:43,mallory@evil.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.9,None,Clean,Delivered,1848,5,3
+2025-08-09 21:53:06,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,203.0.113.5,Malware,Malicious,Blocked,3782,4,1
+2025-08-08 09:16:32,mallory@evil.com,john@company.com,Urgent: Account verification needed,192.168.1.10,None,Clean,Delivered,1672,3,1
+2025-08-11 17:07:39,spam@phish.com,support@company.com,Monthly report,192.168.1.1,None,Clean,Delivered,1645,0,2
+2025-08-03 12:26:13,bob@example.org,john@company.com,Meeting schedule,203.0.113.9,None,Clean,Delivered,2249,2,3
+2025-08-08 14:31:55,alice@example.com,it@company.com,Security Alert: Suspicious login detected,192.168.1.10,None,Clean,Delivered,660,2,3
+2025-08-14 09:02:18,alice@example.com,support@company.com,Project update,192.168.1.15,None,Clean,Delivered,1574,0,2
+2025-08-01 12:59:36,mallory@evil.com,sarah@company.com,Meeting schedule,192.168.1.7,None,Clean,Delivered,53,3,0
+2025-08-04 03:38:49,mallory@evil.com,john@company.com,Monthly report,203.0.113.2,Spam,Suspicious,Quarantined,1929,1,3
+2025-08-11 01:18:04,mallory@evil.com,sarah@company.com,Project update,192.168.1.5,None,Clean,Delivered,3403,2,2
+2025-08-05 21:11:33,mallory@evil.com,john@company.com,Security Alert: Suspicious login detected,192.168.1.15,None,Clean,Delivered,4392,5,0
+2025-08-02 15:45:42,alice@example.com,john@company.com,Project update,203.0.113.7,None,Clean,Delivered,165,3,1
+2025-08-10 02:43:05,alice@example.com,sarah@company.com,You've won a prize!,192.168.1.14,Phishing,Malicious,Quarantined,321,1,0
+2025-08-08 09:51:31,mallory@evil.com,john@company.com,Meeting schedule,203.0.113.8,Malware,Malicious,Blocked,4317,1,0
+2025-08-03 13:59:17,mallory@evil.com,sarah@company.com,Security Alert: Suspicious login detected,203.0.113.5,None,Clean,Delivered,753,4,3
+2025-08-11 23:32:35,mallory@evil.com,john@company.com,Urgent: Account verification needed,192.168.1.10,Spam,Suspicious,Quarantined,1260,1,2
+2025-08-05 06:27:02,alice@example.com,it@company.com,Project update,203.0.113.2,None,Clean,Delivered,3946,5,3
+2025-08-03 07:00:17,mallory@evil.com,support@company.com,Project update,192.168.1.10,None,Clean,Delivered,1655,4,2
+2025-08-09 21:47:12,bob@example.org,support@company.com,Meeting schedule,203.0.113.6,None,Clean,Delivered,3516,2,0
+2025-08-14 21:14:19,spam@phish.com,it@company.com,You've won a prize!,192.168.1.5,None,Clean,Delivered,462,0,0
+2025-08-13 16:13:13,bob@example.org,it@company.com,You've won a prize!,192.168.1.15,None,Clean,Delivered,4774,4,1
+2025-08-09 11:19:17,charlie@example.net,support@company.com,Project update,192.168.1.9,None,Clean,Delivered,1618,2,0
+2025-08-01 09:51:56,spam@phish.com,support@company.com,Urgent: Account verification needed,192.168.1.4,Phishing,Malicious,Quarantined,4841,5,2
+2025-08-11 03:05:20,spam@phish.com,support@company.com,Urgent: Account verification needed,203.0.113.6,None,Clean,Delivered,2953,0,0
+2025-08-06 13:41:04,spam@phish.com,support@company.com,Meeting schedule,192.168.1.5,Spam,Suspicious,Blocked,1990,2,3
+2025-08-07 01:27:51,bob@example.org,support@company.com,Meeting schedule,192.168.1.3,None,Clean,Delivered,4292,0,0
+2025-08-08 21:05:20,mallory@evil.com,sarah@company.com,Meeting schedule,192.168.1.15,None,Clean,Delivered,2761,0,3
+2025-08-06 09:40:59,spam@phish.com,it@company.com,Meeting schedule,192.168.1.6,None,Clean,Delivered,1387,0,2
+2025-08-04 17:46:32,alice@example.com,john@company.com,Invoice attached,203.0.113.8,None,Clean,Delivered,3889,5,1
+2025-08-01 21:45:09,bob@example.org,john@company.com,Security Alert: Suspicious login detected,192.168.1.3,Phishing,Malicious,Blocked,2481,0,3
+2025-08-11 05:03:38,spam@phish.com,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.12,None,Clean,Delivered,735,0,0
+2025-08-11 22:08:22,alice@example.com,support@company.com,Security Alert: Suspicious login detected,192.168.1.1,None,Clean,Delivered,922,5,0
+2025-08-14 16:36:48,mallory@evil.com,sarah@company.com,Monthly report,203.0.113.9,Malware,Malicious,Blocked,2879,0,3
+2025-08-08 11:36:13,alice@example.com,sarah@company.com,Meeting schedule,192.168.1.17,None,Clean,Delivered,1680,2,0
+2025-08-08 20:48:19,alice@example.com,support@company.com,Project update,192.168.1.11,None,Clean,Delivered,3868,5,1
+2025-08-02 19:19:05,bob@example.org,sarah@company.com,Meeting schedule,192.168.1.11,None,Clean,Delivered,3281,2,1
+2025-08-05 06:43:35,mallory@evil.com,john@company.com,Monthly report,192.168.1.1,None,Clean,Delivered,3911,3,3
+2025-08-03 04:47:20,bob@example.org,sarah@company.com,Meeting schedule,192.168.1.8,Phishing,Malicious,Quarantined,1270,3,0
+2025-08-01 19:57:45,spam@phish.com,john@company.com,Urgent: Account verification needed,192.168.1.19,None,Clean,Delivered,2049,3,1
+2025-08-08 15:34:39,bob@example.org,john@company.com,Security Alert: Suspicious login detected,192.168.1.4,Spam,Suspicious,Quarantined,609,1,0
+2025-08-06 09:59:34,charlie@example.net,it@company.com,Monthly report,192.168.1.11,None,Clean,Delivered,1390,5,3
+2025-08-05 02:48:38,spam@phish.com,support@company.com,Monthly report,192.168.1.16,None,Clean,Delivered,499,3,3
+2025-08-05 13:47:31,mallory@evil.com,john@company.com,Meeting schedule,192.168.1.8,None,Clean,Delivered,423,0,3
+2025-08-08 07:50:19,bob@example.org,john@company.com,Urgent: Account verification needed,203.0.113.5,Spam,Suspicious,Blocked,1881,3,1
+2025-08-14 21:03:06,bob@example.org,sarah@company.com,Urgent: Account verification needed,203.0.113.5,None,Clean,Delivered,69,0,3
+2025-08-13 06:52:08,spam@phish.com,sarah@company.com,Security Alert: Suspicious login detected,192.168.1.11,Malware,Malicious,Blocked,1578,2,3
+2025-08-03 13:19:09,alice@example.com,sarah@company.com,You've won a prize!,203.0.113.9,None,Clean,Delivered,1313,4,1
+2025-08-02 22:09:58,alice@example.com,it@company.com,Meeting schedule,192.168.1.17,None,Clean,Delivered,3272,3,3
+2025-08-07 03:13:52,alice@example.com,it@company.com,Urgent: Account verification needed,192.168.1.18,Spam,Suspicious,Blocked,2715,3,1
+2025-08-07 17:05:19,charlie@example.net,sarah@company.com,Meeting schedule,192.168.1.10,Spam,Suspicious,Quarantined,380,4,1

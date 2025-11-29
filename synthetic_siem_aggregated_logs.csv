@@ -1,0 +1,501 @@
+timestamp,event_source,event_type,severity,source_ip,destination_ip,action_taken,related_user
+2025-08-07 22:53:56,Firewall,Authentication Failure,Low,10.0.0.6,10.0.0.13,Blocked,asmith
+2025-08-12 21:42:00,IDS,Suspicious Traffic,Medium,10.0.0.2,10.0.0.20,Investigated,mjohnson
+2025-08-02 05:04:24,Email Gateway,Data Exfiltration,Medium,10.0.0.45,10.0.0.17,Quarantined,mjohnson
+2025-08-05 03:49:28,AD Server,Data Exfiltration,Low,10.0.0.39,10.0.0.48,Alert Generated,admin
+2025-08-12 12:40:00,Email Gateway,Malware Detected,Medium,10.0.0.40,10.0.0.29,Investigated,admin
+2025-08-09 07:07:22,Antivirus,Policy Violation,Low,10.0.0.27,10.0.0.7,Quarantined,jdoe
+2025-08-06 04:59:11,Antivirus,Port Scan,Medium,10.0.0.11,10.0.0.14,Investigated,gwhite
+2025-08-03 15:04:45,Email Gateway,Suspicious Traffic,High,10.0.0.41,10.0.0.39,Investigated,admin
+2025-08-05 09:24:14,IDS,Port Scan,High,10.0.0.18,10.0.0.28,Investigated,admin
+2025-08-03 20:25:18,Email Gateway,Authentication Failure,Critical,10.0.0.25,10.0.0.44,Quarantined,mjohnson
+2025-08-14 19:14:04,Antivirus,Suspicious Traffic,Low,10.0.0.23,10.0.0.33,Investigated,gwhite
+2025-08-05 18:05:56,Antivirus,Data Exfiltration,Medium,10.0.0.49,10.0.0.19,Investigated,jdoe
+2025-08-07 00:49:40,Email Gateway,Policy Violation,High,10.0.0.15,10.0.0.6,Alert Generated,asmith
+2025-08-11 23:02:41,Firewall,Authentication Failure,Low,10.0.0.5,10.0.0.2,Blocked,gwhite
+2025-08-01 19:09:50,IDS,Policy Violation,Critical,10.0.0.17,10.0.0.33,Blocked,jdoe
+2025-08-11 10:56:04,Antivirus,Suspicious Traffic,Critical,10.0.0.3,10.0.0.44,Quarantined,gwhite
+2025-08-03 04:28:19,Email Gateway,Policy Violation,Low,10.0.0.41,10.0.0.46,Investigated,mjohnson
+2025-08-03 16:57:58,Antivirus,Authentication Failure,Medium,10.0.0.43,10.0.0.20,Blocked,mjohnson
+2025-08-06 12:49:00,AD Server,Policy Violation,Low,10.0.0.38,10.0.0.5,Quarantined,admin
+2025-08-12 22:07:16,Firewall,Data Exfiltration,High,10.0.0.34,10.0.0.14,Investigated,mjohnson
+2025-08-03 13:35:02,Email Gateway,Malware Detected,Low,10.0.0.9,10.0.0.35,Alert Generated,jdoe
+2025-08-10 18:49:17,IDS,Malware Detected,Low,10.0.0.45,10.0.0.10,Blocked,mjohnson
+2025-08-04 10:02:23,Web Proxy,Policy Violation,High,10.0.0.46,10.0.0.25,Investigated,admin
+2025-08-05 09:07:40,AD Server,Policy Violation,High,10.0.0.9,10.0.0.31,Quarantined,admin
+2025-08-03 08:49:15,Firewall,Authentication Failure,Critical,10.0.0.46,10.0.0.24,Alert Generated,admin
+2025-08-14 20:26:07,Email Gateway,Policy Violation,Medium,10.0.0.15,10.0.0.6,Quarantined,asmith
+2025-08-14 02:02:43,IDS,Suspicious Traffic,Critical,10.0.0.43,10.0.0.22,Blocked,asmith
+2025-08-10 18:39:00,Antivirus,Port Scan,Low,10.0.0.33,10.0.0.37,Investigated,gwhite
+2025-08-01 20:58:14,Email Gateway,Policy Violation,High,10.0.0.14,10.0.0.39,Blocked,asmith
+2025-08-04 09:17:31,Antivirus,Port Scan,Medium,10.0.0.30,10.0.0.1,Investigated,admin
+2025-08-07 10:21:05,Web Proxy,Policy Violation,Low,10.0.0.30,10.0.0.21,Alert Generated,asmith
+2025-08-01 14:58:13,IDS,Port Scan,Critical,10.0.0.14,10.0.0.21,Quarantined,admin
+2025-08-03 03:52:14,Firewall,Policy Violation,High,10.0.0.43,10.0.0.27,Blocked,admin
+2025-08-02 23:30:33,Firewall,Suspicious Traffic,Critical,10.0.0.7,10.0.0.6,Quarantined,jdoe
+2025-08-10 15:13:13,Firewall,Suspicious Traffic,Critical,10.0.0.17,10.0.0.43,Investigated,asmith
+2025-08-03 14:35:53,Web Proxy,Data Exfiltration,Low,10.0.0.31,10.0.0.28,Quarantined,jdoe
+2025-08-07 13:02:34,Web Proxy,Suspicious Traffic,Medium,10.0.0.47,10.0.0.2,Alert Generated,asmith
+2025-08-02 14:54:13,AD Server,Malware Detected,Medium,10.0.0.39,10.0.0.20,Quarantined,mjohnson
+2025-08-09 06:23:27,Web Proxy,Suspicious Traffic,Critical,10.0.0.36,10.0.0.11,Blocked,admin
+2025-08-04 08:22:05,Web Proxy,Data Exfiltration,Medium,10.0.0.31,10.0.0.36,Blocked,mjohnson
+2025-08-13 15:57:54,Email Gateway,Suspicious Traffic,Medium,10.0.0.35,10.0.0.33,Investigated,mjohnson
+2025-08-04 11:14:19,Antivirus,Port Scan,High,10.0.0.20,10.0.0.10,Investigated,asmith
+2025-08-03 04:10:23,Web Proxy,Port Scan,Critical,10.0.0.43,10.0.0.45,Alert Generated,gwhite
+2025-08-10 02:25:17,Web Proxy,Policy Violation,Critical,10.0.0.19,10.0.0.29,Quarantined,asmith
+2025-08-11 04:47:09,Web Proxy,Malware Detected,Low,10.0.0.49,10.0.0.11,Investigated,jdoe
+2025-08-06 06:07:59,IDS,Authentication Failure,Low,10.0.0.7,10.0.0.35,Investigated,gwhite
+2025-08-04 15:01:44,Firewall,Data Exfiltration,Low,10.0.0.18,10.0.0.32,Blocked,admin
+2025-08-05 19:52:58,Firewall,Policy Violation,Low,10.0.0.27,10.0.0.19,Investigated,gwhite
+2025-08-05 14:25:03,AD Server,Authentication Failure,Low,10.0.0.25,10.0.0.7,Alert Generated,mjohnson
+2025-08-02 12:37:26,Email Gateway,Authentication Failure,Critical,10.0.0.1,10.0.0.39,Alert Generated,gwhite
+2025-08-06 14:13:23,Web Proxy,Suspicious Traffic,Critical,10.0.0.44,10.0.0.33,Quarantined,mjohnson
+2025-08-11 20:14:27,Web Proxy,Malware Detected,Low,10.0.0.7,10.0.0.45,Quarantined,asmith
+2025-08-05 09:26:41,Web Proxy,Data Exfiltration,Medium,10.0.0.41,10.0.0.5,Quarantined,jdoe
+2025-08-12 01:43:09,Firewall,Suspicious Traffic,Medium,10.0.0.19,10.0.0.20,Alert Generated,asmith
+2025-08-13 05:03:16,Email Gateway,Malware Detected,High,10.0.0.1,10.0.0.25,Quarantined,mjohnson
+2025-08-06 09:51:45,Antivirus,Port Scan,Low,10.0.0.25,10.0.0.43,Investigated,asmith
+2025-08-09 14:23:59,Email Gateway,Policy Violation,High,10.0.0.43,10.0.0.44,Quarantined,mjohnson
+2025-08-05 23:11:34,Antivirus,Policy Violation,Critical,10.0.0.49,10.0.0.34,Alert Generated,admin
+2025-08-10 02:17:30,IDS,Policy Violation,Medium,10.0.0.48,10.0.0.6,Investigated,jdoe
+2025-08-14 00:44:38,Firewall,Port Scan,Low,10.0.0.21,10.0.0.6,Blocked,mjohnson
+2025-08-03 15:11:19,AD Server,Policy Violation,Critical,10.0.0.10,10.0.0.19,Quarantined,gwhite
+2025-08-03 02:09:37,Web Proxy,Suspicious Traffic,Medium,10.0.0.3,10.0.0.12,Quarantined,jdoe
+2025-08-12 17:54:31,Firewall,Malware Detected,Critical,10.0.0.11,10.0.0.41,Investigated,admin
+2025-08-02 18:27:10,Antivirus,Authentication Failure,High,10.0.0.20,10.0.0.30,Quarantined,mjohnson
+2025-08-05 15:30:35,Email Gateway,Policy Violation,Critical,10.0.0.5,10.0.0.45,Quarantined,jdoe
+2025-08-04 14:00:23,IDS,Policy Violation,High,10.0.0.31,10.0.0.32,Investigated,mjohnson
+2025-08-08 05:21:08,Firewall,Malware Detected,Medium,10.0.0.20,10.0.0.14,Blocked,jdoe
+2025-08-12 23:38:40,IDS,Authentication Failure,High,10.0.0.28,10.0.0.47,Quarantined,jdoe
+2025-08-06 21:35:23,Antivirus,Suspicious Traffic,Critical,10.0.0.43,10.0.0.22,Investigated,gwhite
+2025-08-09 19:07:34,Web Proxy,Malware Detected,Medium,10.0.0.44,10.0.0.3,Investigated,asmith
+2025-08-07 03:19:04,Antivirus,Suspicious Traffic,Medium,10.0.0.39,10.0.0.46,Quarantined,admin
+2025-08-09 15:54:23,Email Gateway,Suspicious Traffic,Medium,10.0.0.15,10.0.0.12,Blocked,admin
+2025-08-02 08:09:53,Email Gateway,Suspicious Traffic,Critical,10.0.0.5,10.0.0.10,Investigated,asmith
+2025-08-07 08:40:13,Antivirus,Suspicious Traffic,Critical,10.0.0.14,10.0.0.33,Quarantined,admin
+2025-08-09 18:24:07,Antivirus,Data Exfiltration,High,10.0.0.37,10.0.0.3,Investigated,mjohnson
+2025-08-04 05:03:56,Email Gateway,Malware Detected,Critical,10.0.0.18,10.0.0.1,Alert Generated,mjohnson
+2025-08-09 04:17:33,Email Gateway,Data Exfiltration,Low,10.0.0.4,10.0.0.3,Quarantined,gwhite
+2025-08-14 21:51:14,Web Proxy,Policy Violation,Critical,10.0.0.22,10.0.0.24,Blocked,jdoe
+2025-08-03 09:26:08,Antivirus,Port Scan,Low,10.0.0.7,10.0.0.12,Alert Generated,mjohnson
+2025-08-14 21:04:55,AD Server,Policy Violation,High,10.0.0.42,10.0.0.31,Blocked,gwhite
+2025-08-10 03:02:41,Email Gateway,Suspicious Traffic,Low,10.0.0.9,10.0.0.5,Blocked,mjohnson
+2025-08-10 05:37:27,Antivirus,Port Scan,High,10.0.0.4,10.0.0.43,Alert Generated,mjohnson
+2025-08-07 23:11:48,Web Proxy,Data Exfiltration,Medium,10.0.0.44,10.0.0.21,Blocked,asmith
+2025-08-13 10:52:17,Antivirus,Suspicious Traffic,Medium,10.0.0.43,10.0.0.42,Investigated,asmith
+2025-08-04 11:32:41,Web Proxy,Suspicious Traffic,Low,10.0.0.30,10.0.0.18,Investigated,jdoe
+2025-08-02 09:11:05,AD Server,Suspicious Traffic,Critical,10.0.0.24,10.0.0.26,Alert Generated,mjohnson
+2025-08-10 10:53:26,Email Gateway,Data Exfiltration,Low,10.0.0.21,10.0.0.41,Investigated,admin
+2025-08-14 09:40:16,Antivirus,Data Exfiltration,Medium,10.0.0.38,10.0.0.37,Quarantined,gwhite
+2025-08-06 05:48:39,Web Proxy,Malware Detected,Low,10.0.0.7,10.0.0.34,Blocked,admin
+2025-08-02 04:09:21,AD Server,Port Scan,Critical,10.0.0.39,10.0.0.17,Investigated,admin
+2025-08-06 10:33:54,AD Server,Malware Detected,High,10.0.0.35,10.0.0.48,Blocked,admin
+2025-08-05 02:55:22,Email Gateway,Data Exfiltration,Critical,10.0.0.40,10.0.0.48,Quarantined,jdoe
+2025-08-06 05:54:08,AD Server,Authentication Failure,Medium,10.0.0.38,10.0.0.47,Investigated,gwhite
+2025-08-04 09:44:02,Email Gateway,Policy Violation,High,10.0.0.37,10.0.0.1,Alert Generated,jdoe
+2025-08-10 03:06:36,AD Server,Malware Detected,Critical,10.0.0.45,10.0.0.3,Blocked,gwhite
+2025-08-05 05:20:22,AD Server,Port Scan,High,10.0.0.5,10.0.0.46,Alert Generated,admin
+2025-08-13 01:15:53,AD Server,Port Scan,High,10.0.0.42,10.0.0.25,Investigated,jdoe
+2025-08-04 21:04:10,Web Proxy,Suspicious Traffic,Low,10.0.0.13,10.0.0.38,Investigated,admin
+2025-08-06 02:19:50,IDS,Policy Violation,High,10.0.0.46,10.0.0.13,Quarantined,mjohnson
+2025-08-11 11:04:24,Antivirus,Authentication Failure,Low,10.0.0.48,10.0.0.7,Investigated,mjohnson
+2025-08-10 04:57:30,IDS,Suspicious Traffic,Critical,10.0.0.37,10.0.0.14,Quarantined,asmith
+2025-08-08 01:19:53,IDS,Suspicious Traffic,Critical,10.0.0.9,10.0.0.45,Quarantined,mjohnson
+2025-08-02 14:33:46,Email Gateway,Policy Violation,Medium,10.0.0.37,10.0.0.16,Investigated,asmith
+2025-08-12 02:24:04,Web Proxy,Suspicious Traffic,High,10.0.0.46,10.0.0.36,Alert Generated,jdoe
+2025-08-01 15:08:45,Antivirus,Malware Detected,Critical,10.0.0.26,10.0.0.15,Alert Generated,asmith
+2025-08-07 19:15:37,Email Gateway,Suspicious Traffic,Medium,10.0.0.27,10.0.0.29,Investigated,asmith
+2025-08-06 19:05:00,Antivirus,Suspicious Traffic,Critical,10.0.0.43,10.0.0.27,Quarantined,mjohnson
+2025-08-06 17:49:19,IDS,Authentication Failure,Medium,10.0.0.34,10.0.0.21,Blocked,jdoe
+2025-08-03 14:43:43,Antivirus,Suspicious Traffic,Critical,10.0.0.31,10.0.0.13,Alert Generated,gwhite
+2025-08-04 00:56:34,Web Proxy,Malware Detected,Critical,10.0.0.45,10.0.0.6,Quarantined,jdoe
+2025-08-06 04:27:18,Web Proxy,Suspicious Traffic,High,10.0.0.23,10.0.0.12,Alert Generated,asmith
+2025-08-08 13:14:53,Web Proxy,Authentication Failure,Critical,10.0.0.44,10.0.0.33,Quarantined,mjohnson
+2025-08-04 17:23:12,IDS,Malware Detected,Critical,10.0.0.14,10.0.0.25,Alert Generated,admin
+2025-08-04 17:43:11,Web Proxy,Suspicious Traffic,High,10.0.0.44,10.0.0.16,Quarantined,asmith
+2025-08-08 18:11:46,IDS,Suspicious Traffic,Medium,10.0.0.6,10.0.0.27,Investigated,mjohnson
+2025-08-05 09:52:19,Firewall,Data Exfiltration,Medium,10.0.0.5,10.0.0.47,Investigated,mjohnson
+2025-08-04 00:59:51,Firewall,Malware Detected,Critical,10.0.0.14,10.0.0.11,Blocked,gwhite
+2025-08-07 04:09:02,Firewall,Port Scan,Low,10.0.0.10,10.0.0.46,Investigated,mjohnson
+2025-08-13 09:22:24,Antivirus,Malware Detected,High,10.0.0.5,10.0.0.15,Blocked,admin
+2025-08-14 01:24:48,IDS,Data Exfiltration,Low,10.0.0.29,10.0.0.45,Blocked,asmith
+2025-08-05 15:27:58,IDS,Port Scan,Medium,10.0.0.3,10.0.0.21,Alert Generated,admin
+2025-08-01 07:11:46,Firewall,Suspicious Traffic,Low,10.0.0.39,10.0.0.22,Investigated,jdoe
+2025-08-09 20:58:39,IDS,Suspicious Traffic,Critical,10.0.0.18,10.0.0.39,Alert Generated,admin
+2025-08-11 05:59:51,IDS,Port Scan,Critical,10.0.0.22,10.0.0.20,Quarantined,asmith
+2025-08-10 16:34:58,Firewall,Suspicious Traffic,Low,10.0.0.23,10.0.0.29,Blocked,asmith
+2025-08-01 14:50:17,Web Proxy,Authentication Failure,Low,10.0.0.18,10.0.0.11,Investigated,asmith
+2025-08-11 05:51:28,Firewall,Suspicious Traffic,Medium,10.0.0.47,10.0.0.35,Quarantined,admin
+2025-08-05 09:04:09,Web Proxy,Data Exfiltration,Critical,10.0.0.3,10.0.0.36,Alert Generated,jdoe
+2025-08-09 10:45:40,AD Server,Authentication Failure,High,10.0.0.43,10.0.0.6,Blocked,gwhite
+2025-08-07 22:53:06,AD Server,Data Exfiltration,Low,10.0.0.18,10.0.0.49,Alert Generated,asmith
+2025-08-09 13:49:02,Antivirus,Authentication Failure,Low,10.0.0.43,10.0.0.15,Alert Generated,mjohnson
+2025-08-02 16:34:36,Email Gateway,Policy Violation,Critical,10.0.0.30,10.0.0.43,Investigated,admin
+2025-08-02 09:06:09,Firewall,Malware Detected,High,10.0.0.34,10.0.0.5,Quarantined,asmith
+2025-08-06 10:25:10,Email Gateway,Data Exfiltration,Critical,10.0.0.16,10.0.0.44,Blocked,mjohnson
+2025-08-06 17:16:36,Email Gateway,Policy Violation,High,10.0.0.11,10.0.0.10,Investigated,jdoe
+2025-08-14 09:23:01,Firewall,Data Exfiltration,High,10.0.0.32,10.0.0.1,Alert Generated,gwhite
+2025-08-07 05:09:10,IDS,Authentication Failure,Medium,10.0.0.27,10.0.0.48,Alert Generated,gwhite
+2025-08-06 17:29:21,Firewall,Authentication Failure,High,10.0.0.28,10.0.0.30,Investigated,mjohnson
+2025-08-04 14:10:13,Web Proxy,Malware Detected,Low,10.0.0.37,10.0.0.42,Investigated,gwhite
+2025-08-12 05:24:58,AD Server,Data Exfiltration,Critical,10.0.0.13,10.0.0.13,Alert Generated,admin
+2025-08-13 06:52:13,Antivirus,Malware Detected,Critical,10.0.0.2,10.0.0.28,Alert Generated,mjohnson
+2025-08-03 02:21:51,AD Server,Port Scan,Critical,10.0.0.1,10.0.0.6,Investigated,gwhite
+2025-08-12 23:12:51,Antivirus,Policy Violation,High,10.0.0.18,10.0.0.9,Alert Generated,gwhite
+2025-08-13 12:08:29,Web Proxy,Suspicious Traffic,High,10.0.0.36,10.0.0.38,Blocked,asmith
+2025-08-06 07:43:39,AD Server,Authentication Failure,Low,10.0.0.47,10.0.0.42,Alert Generated,admin
+2025-08-05 07:10:38,Email Gateway,Port Scan,Medium,10.0.0.6,10.0.0.45,Blocked,admin
+2025-08-10 19:35:13,Antivirus,Suspicious Traffic,Critical,10.0.0.15,10.0.0.47,Blocked,mjohnson
+2025-08-03 04:36:31,Firewall,Data Exfiltration,High,10.0.0.35,10.0.0.48,Blocked,gwhite
+2025-08-07 07:59:32,Firewall,Policy Violation,Medium,10.0.0.17,10.0.0.49,Investigated,mjohnson
+2025-08-10 02:18:43,Web Proxy,Port Scan,Low,10.0.0.32,10.0.0.15,Alert Generated,admin
+2025-08-03 20:31:04,Firewall,Data Exfiltration,High,10.0.0.37,10.0.0.14,Blocked,jdoe
+2025-08-09 00:43:47,Antivirus,Data Exfiltration,Medium,10.0.0.35,10.0.0.3,Investigated,asmith
+2025-08-05 00:29:51,Web Proxy,Data Exfiltration,Critical,10.0.0.32,10.0.0.47,Blocked,admin
+2025-08-13 12:47:20,Web Proxy,Suspicious Traffic,Critical,10.0.0.33,10.0.0.49,Investigated,asmith
+2025-08-09 02:44:00,Firewall,Policy Violation,Low,10.0.0.14,10.0.0.34,Blocked,admin
+2025-08-11 00:24:27,Firewall,Data Exfiltration,Critical,10.0.0.47,10.0.0.36,Blocked,gwhite
+2025-08-14 08:09:13,Antivirus,Malware Detected,Critical,10.0.0.7,10.0.0.25,Blocked,jdoe
+2025-08-13 07:36:48,Antivirus,Data Exfiltration,High,10.0.0.12,10.0.0.12,Investigated,mjohnson
+2025-08-04 15:56:56,AD Server,Authentication Failure,Low,10.0.0.11,10.0.0.33,Quarantined,asmith
+2025-08-09 10:55:39,Antivirus,Malware Detected,Medium,10.0.0.9,10.0.0.41,Investigated,gwhite
+2025-08-02 10:04:27,IDS,Policy Violation,Medium,10.0.0.40,10.0.0.36,Quarantined,asmith
+2025-08-08 12:38:18,Firewall,Malware Detected,High,10.0.0.44,10.0.0.44,Investigated,jdoe
+2025-08-09 21:48:17,Antivirus,Data Exfiltration,Critical,10.0.0.29,10.0.0.22,Blocked,jdoe
+2025-08-02 11:14:09,Web Proxy,Port Scan,Medium,10.0.0.37,10.0.0.34,Blocked,admin
+2025-08-12 00:40:53,IDS,Policy Violation,High,10.0.0.40,10.0.0.35,Investigated,gwhite
+2025-08-06 19:23:01,Antivirus,Port Scan,High,10.0.0.25,10.0.0.13,Alert Generated,gwhite
+2025-08-12 00:21:22,Firewall,Authentication Failure,Medium,10.0.0.14,10.0.0.11,Alert Generated,jdoe
+2025-08-02 17:35:03,Firewall,Authentication Failure,Critical,10.0.0.15,10.0.0.18,Blocked,mjohnson
+2025-08-07 14:04:50,Antivirus,Port Scan,Critical,10.0.0.24,10.0.0.19,Investigated,mjohnson
+2025-08-11 01:16:11,IDS,Policy Violation,Critical,10.0.0.10,10.0.0.17,Quarantined,mjohnson
+2025-08-01 11:22:25,AD Server,Malware Detected,Critical,10.0.0.25,10.0.0.36,Quarantined,mjohnson
+2025-08-07 07:52:00,IDS,Authentication Failure,Low,10.0.0.20,10.0.0.18,Alert Generated,gwhite
+2025-08-02 00:33:48,AD Server,Suspicious Traffic,Low,10.0.0.29,10.0.0.18,Investigated,gwhite
+2025-08-11 00:39:35,IDS,Data Exfiltration,Critical,10.0.0.9,10.0.0.8,Blocked,gwhite
+2025-08-10 07:58:02,AD Server,Malware Detected,High,10.0.0.5,10.0.0.28,Alert Generated,jdoe
+2025-08-11 04:02:43,Antivirus,Port Scan,High,10.0.0.31,10.0.0.27,Alert Generated,admin
+2025-08-04 22:21:24,Antivirus,Authentication Failure,Low,10.0.0.4,10.0.0.10,Investigated,admin
+2025-08-12 06:57:06,Web Proxy,Malware Detected,Medium,10.0.0.38,10.0.0.14,Quarantined,asmith
+2025-08-08 14:03:05,Email Gateway,Port Scan,Critical,10.0.0.41,10.0.0.44,Quarantined,gwhite
+2025-08-13 09:08:34,Email Gateway,Data Exfiltration,Critical,10.0.0.37,10.0.0.6,Quarantined,mjohnson
+2025-08-02 08:43:34,Web Proxy,Port Scan,Low,10.0.0.43,10.0.0.38,Blocked,jdoe
+2025-08-09 17:44:00,Email Gateway,Data Exfiltration,Medium,10.0.0.29,10.0.0.2,Blocked,asmith
+2025-08-07 15:43:30,IDS,Data Exfiltration,Critical,10.0.0.17,10.0.0.48,Investigated,mjohnson
+2025-08-02 23:57:47,Firewall,Suspicious Traffic,High,10.0.0.14,10.0.0.27,Investigated,mjohnson
+2025-08-07 11:20:50,Firewall,Malware Detected,Medium,10.0.0.32,10.0.0.5,Quarantined,gwhite
+2025-08-11 10:35:51,Email Gateway,Port Scan,High,10.0.0.35,10.0.0.17,Quarantined,gwhite
+2025-08-03 01:11:10,IDS,Malware Detected,Critical,10.0.0.45,10.0.0.17,Blocked,asmith
+2025-08-09 18:04:34,Firewall,Policy Violation,Critical,10.0.0.11,10.0.0.3,Quarantined,jdoe
+2025-08-11 16:16:21,AD Server,Policy Violation,Medium,10.0.0.32,10.0.0.15,Investigated,admin
+2025-08-09 20:15:17,Firewall,Authentication Failure,Medium,10.0.0.16,10.0.0.26,Investigated,gwhite
+2025-08-01 16:47:07,IDS,Port Scan,Critical,10.0.0.41,10.0.0.7,Investigated,asmith
+2025-08-13 17:41:27,Email Gateway,Data Exfiltration,Critical,10.0.0.23,10.0.0.33,Alert Generated,admin
+2025-08-11 16:21:42,Firewall,Policy Violation,Critical,10.0.0.43,10.0.0.2,Investigated,gwhite
+2025-08-05 20:39:21,Email Gateway,Policy Violation,Critical,10.0.0.3,10.0.0.12,Investigated,asmith
+2025-08-14 17:43:12,AD Server,Malware Detected,Critical,10.0.0.35,10.0.0.49,Alert Generated,gwhite
+2025-08-02 07:59:16,IDS,Data Exfiltration,Medium,10.0.0.48,10.0.0.27,Alert Generated,gwhite
+2025-08-02 03:22:48,Email Gateway,Suspicious Traffic,Critical,10.0.0.22,10.0.0.38,Quarantined,admin
+2025-08-12 02:42:09,IDS,Authentication Failure,Critical,10.0.0.16,10.0.0.1,Blocked,jdoe
+2025-08-14 11:28:05,Web Proxy,Policy Violation,Medium,10.0.0.2,10.0.0.18,Quarantined,asmith
+2025-08-13 05:48:31,Firewall,Malware Detected,Critical,10.0.0.27,10.0.0.3,Blocked,jdoe
+2025-08-02 18:06:39,IDS,Malware Detected,Low,10.0.0.27,10.0.0.3,Alert Generated,asmith
+2025-08-10 20:02:17,AD Server,Port Scan,Medium,10.0.0.8,10.0.0.37,Alert Generated,asmith
+2025-08-10 04:45:14,Email Gateway,Suspicious Traffic,Low,10.0.0.32,10.0.0.49,Alert Generated,mjohnson
+2025-08-09 07:15:34,Email Gateway,Port Scan,High,10.0.0.27,10.0.0.23,Quarantined,asmith
+2025-08-08 20:54:05,Web Proxy,Malware Detected,High,10.0.0.33,10.0.0.35,Investigated,jdoe
+2025-08-01 15:52:59,Email Gateway,Authentication Failure,High,10.0.0.49,10.0.0.6,Quarantined,gwhite
+2025-08-09 20:12:26,IDS,Suspicious Traffic,Low,10.0.0.27,10.0.0.26,Alert Generated,mjohnson
+2025-08-11 09:26:37,Email Gateway,Malware Detected,Low,10.0.0.25,10.0.0.17,Investigated,gwhite
+2025-08-09 21:24:31,Email Gateway,Malware Detected,High,10.0.0.30,10.0.0.19,Quarantined,gwhite
+2025-08-04 04:20:08,Firewall,Suspicious Traffic,Critical,10.0.0.13,10.0.0.36,Investigated,admin
+2025-08-02 22:08:17,Email Gateway,Authentication Failure,Low,10.0.0.10,10.0.0.14,Investigated,gwhite
+2025-08-03 01:21:59,AD Server,Port Scan,Critical,10.0.0.44,10.0.0.29,Quarantined,mjohnson
+2025-08-08 23:07:20,Antivirus,Port Scan,Critical,10.0.0.11,10.0.0.5,Alert Generated,admin
+2025-08-07 09:10:36,IDS,Suspicious Traffic,Low,10.0.0.14,10.0.0.20,Quarantined,gwhite
+2025-08-03 23:31:39,IDS,Malware Detected,Low,10.0.0.11,10.0.0.10,Alert Generated,jdoe
+2025-08-05 08:09:07,Firewall,Policy Violation,Low,10.0.0.46,10.0.0.13,Alert Generated,asmith
+2025-08-08 15:27:05,AD Server,Port Scan,Low,10.0.0.5,10.0.0.40,Quarantined,asmith
+2025-08-10 09:58:18,IDS,Authentication Failure,Low,10.0.0.44,10.0.0.19,Blocked,admin
+2025-08-12 14:06:39,Email Gateway,Port Scan,Critical,10.0.0.2,10.0.0.26,Quarantined,mjohnson
+2025-08-05 11:57:59,Antivirus,Malware Detected,Low,10.0.0.46,10.0.0.43,Alert Generated,mjohnson
+2025-08-11 21:41:32,IDS,Authentication Failure,High,10.0.0.22,10.0.0.41,Blocked,jdoe
+2025-08-01 11:16:11,Web Proxy,Data Exfiltration,Medium,10.0.0.5,10.0.0.11,Alert Generated,admin
+2025-08-01 05:54:37,Firewall,Authentication Failure,Medium,10.0.0.16,10.0.0.39,Alert Generated,admin
+2025-08-04 16:35:47,Firewall,Data Exfiltration,Medium,10.0.0.40,10.0.0.28,Blocked,jdoe
+2025-08-08 14:57:18,IDS,Authentication Failure,Medium,10.0.0.39,10.0.0.26,Quarantined,jdoe
+2025-08-12 12:19:52,Email Gateway,Port Scan,Critical,10.0.0.3,10.0.0.32,Quarantined,admin
+2025-08-06 18:02:27,Email Gateway,Data Exfiltration,High,10.0.0.13,10.0.0.41,Blocked,jdoe
+2025-08-12 19:01:25,Firewall,Port Scan,Low,10.0.0.26,10.0.0.25,Alert Generated,asmith
+2025-08-04 00:31:27,Email Gateway,Authentication Failure,Low,10.0.0.11,10.0.0.27,Blocked,asmith
+2025-08-11 18:42:37,IDS,Malware Detected,Critical,10.0.0.28,10.0.0.23,Investigated,gwhite
+2025-08-14 21:35:20,AD Server,Port Scan,Medium,10.0.0.35,10.0.0.29,Investigated,admin
+2025-08-14 21:33:33,Email Gateway,Suspicious Traffic,High,10.0.0.19,10.0.0.44,Alert Generated,admin
+2025-08-07 16:57:23,Antivirus,Policy Violation,Low,10.0.0.34,10.0.0.42,Blocked,asmith
+2025-08-02 06:27:33,Antivirus,Data Exfiltration,Critical,10.0.0.6,10.0.0.37,Investigated,admin
+2025-08-01 05:21:20,AD Server,Malware Detected,Low,10.0.0.38,10.0.0.29,Quarantined,admin
+2025-08-08 22:15:09,Firewall,Policy Violation,Medium,10.0.0.43,10.0.0.15,Investigated,admin
+2025-08-14 17:18:40,Antivirus,Malware Detected,Critical,10.0.0.34,10.0.0.22,Blocked,mjohnson
+2025-08-12 10:51:36,IDS,Policy Violation,Medium,10.0.0.39,10.0.0.39,Quarantined,gwhite
+2025-08-09 15:03:05,IDS,Suspicious Traffic,Medium,10.0.0.13,10.0.0.8,Alert Generated,gwhite
+2025-08-14 16:29:52,Antivirus,Policy Violation,Medium,10.0.0.37,10.0.0.16,Alert Generated,gwhite
+2025-08-07 12:39:11,Email Gateway,Malware Detected,High,10.0.0.3,10.0.0.47,Blocked,gwhite
+2025-08-07 15:16:54,IDS,Malware Detected,Medium,10.0.0.47,10.0.0.1,Alert Generated,admin
+2025-08-02 23:38:58,Antivirus,Data Exfiltration,High,10.0.0.3,10.0.0.22,Investigated,asmith
+2025-08-09 10:46:55,Antivirus,Data Exfiltration,Medium,10.0.0.19,10.0.0.1,Investigated,jdoe
+2025-08-11 15:10:18,Antivirus,Policy Violation,High,10.0.0.26,10.0.0.2,Quarantined,mjohnson
+2025-08-01 17:54:07,Web Proxy,Suspicious Traffic,Medium,10.0.0.1,10.0.0.39,Alert Generated,gwhite
+2025-08-05 11:08:21,Web Proxy,Malware Detected,High,10.0.0.41,10.0.0.22,Quarantined,gwhite
+2025-08-04 06:34:07,Firewall,Authentication Failure,Low,10.0.0.12,10.0.0.23,Alert Generated,admin
+2025-08-13 08:32:57,Web Proxy,Policy Violation,Low,10.0.0.11,10.0.0.39,Blocked,admin
+2025-08-10 21:54:24,Antivirus,Malware Detected,High,10.0.0.8,10.0.0.37,Alert Generated,asmith
+2025-08-11 17:05:41,Firewall,Port Scan,Low,10.0.0.28,10.0.0.37,Investigated,gwhite
+2025-08-11 06:28:35,Email Gateway,Malware Detected,Medium,10.0.0.34,10.0.0.24,Investigated,asmith
+2025-08-04 11:44:52,IDS,Malware Detected,Low,10.0.0.17,10.0.0.29,Alert Generated,mjohnson
+2025-08-03 00:42:53,Antivirus,Policy Violation,Medium,10.0.0.5,10.0.0.3,Blocked,asmith
+2025-08-02 10:43:52,IDS,Data Exfiltration,Low,10.0.0.38,10.0.0.1,Quarantined,mjohnson
+2025-08-07 23:18:24,IDS,Authentication Failure,Low,10.0.0.36,10.0.0.47,Quarantined,asmith
+2025-08-06 15:32:51,Antivirus,Data Exfiltration,High,10.0.0.46,10.0.0.30,Blocked,asmith
+2025-08-01 11:15:38,AD Server,Port Scan,High,10.0.0.37,10.0.0.12,Blocked,gwhite
+2025-08-03 05:36:28,Email Gateway,Policy Violation,Low,10.0.0.28,10.0.0.37,Quarantined,admin
+2025-08-12 18:29:20,Firewall,Port Scan,Medium,10.0.0.30,10.0.0.20,Quarantined,admin
+2025-08-11 15:22:57,IDS,Suspicious Traffic,Critical,10.0.0.25,10.0.0.46,Investigated,gwhite
+2025-08-03 15:12:52,IDS,Port Scan,Medium,10.0.0.2,10.0.0.36,Investigated,jdoe
+2025-08-04 13:47:04,Email Gateway,Data Exfiltration,Critical,10.0.0.44,10.0.0.7,Blocked,jdoe
+2025-08-09 15:20:36,Antivirus,Malware Detected,Critical,10.0.0.22,10.0.0.28,Investigated,admin
+2025-08-08 19:44:16,Antivirus,Authentication Failure,Critical,10.0.0.31,10.0.0.33,Quarantined,jdoe
+2025-08-08 05:44:12,Web Proxy,Data Exfiltration,High,10.0.0.18,10.0.0.6,Blocked,gwhite
+2025-08-10 11:31:35,IDS,Authentication Failure,Low,10.0.0.29,10.0.0.2,Quarantined,gwhite
+2025-08-05 03:41:35,AD Server,Data Exfiltration,Medium,10.0.0.15,10.0.0.46,Investigated,admin
+2025-08-09 18:33:51,IDS,Data Exfiltration,High,10.0.0.22,10.0.0.6,Investigated,jdoe
+2025-08-07 22:23:28,Email Gateway,Port Scan,Low,10.0.0.40,10.0.0.8,Blocked,jdoe
+2025-08-10 06:55:45,Web Proxy,Data Exfiltration,High,10.0.0.10,10.0.0.34,Alert Generated,admin
+2025-08-11 05:33:10,Antivirus,Malware Detected,Low,10.0.0.15,10.0.0.43,Alert Generated,gwhite
+2025-08-13 18:00:22,AD Server,Data Exfiltration,Critical,10.0.0.28,10.0.0.19,Quarantined,asmith
+2025-08-06 14:57:08,IDS,Malware Detected,High,10.0.0.25,10.0.0.19,Blocked,asmith
+2025-08-12 10:42:35,IDS,Suspicious Traffic,Low,10.0.0.29,10.0.0.31,Alert Generated,gwhite
+2025-08-01 06:54:24,AD Server,Suspicious Traffic,Low,10.0.0.10,10.0.0.22,Alert Generated,gwhite
+2025-08-04 17:02:54,AD Server,Suspicious Traffic,High,10.0.0.11,10.0.0.11,Quarantined,asmith
+2025-08-09 22:55:10,Email Gateway,Malware Detected,Critical,10.0.0.40,10.0.0.35,Quarantined,mjohnson
+2025-08-03 08:37:22,AD Server,Malware Detected,High,10.0.0.8,10.0.0.38,Quarantined,mjohnson
+2025-08-04 01:15:02,Email Gateway,Suspicious Traffic,Critical,10.0.0.48,10.0.0.1,Alert Generated,admin
+2025-08-02 01:16:37,Firewall,Data Exfiltration,High,10.0.0.44,10.0.0.47,Quarantined,jdoe
+2025-08-11 05:17:07,Web Proxy,Policy Violation,Low,10.0.0.27,10.0.0.29,Alert Generated,gwhite
+2025-08-14 10:13:35,IDS,Data Exfiltration,High,10.0.0.24,10.0.0.12,Alert Generated,gwhite
+2025-08-06 12:07:45,Email Gateway,Suspicious Traffic,Low,10.0.0.42,10.0.0.39,Quarantined,mjohnson
+2025-08-12 21:22:12,Web Proxy,Data Exfiltration,Critical,10.0.0.33,10.0.0.23,Investigated,admin
+2025-08-08 13:24:16,IDS,Port Scan,High,10.0.0.12,10.0.0.13,Alert Generated,gwhite
+2025-08-12 18:34:01,Firewall,Policy Violation,High,10.0.0.34,10.0.0.31,Quarantined,admin
+2025-08-12 11:26:58,AD Server,Malware Detected,Medium,10.0.0.12,10.0.0.6,Quarantined,asmith
+2025-08-13 11:21:47,Email Gateway,Authentication Failure,Critical,10.0.0.6,10.0.0.20,Quarantined,gwhite
+2025-08-12 02:33:58,Email Gateway,Authentication Failure,High,10.0.0.18,10.0.0.12,Investigated,jdoe
+2025-08-10 21:45:26,Email Gateway,Data Exfiltration,Low,10.0.0.12,10.0.0.27,Quarantined,asmith
+2025-08-11 07:39:17,AD Server,Malware Detected,Low,10.0.0.36,10.0.0.10,Alert Generated,jdoe
+2025-08-09 01:05:05,Email Gateway,Authentication Failure,Low,10.0.0.2,10.0.0.47,Alert Generated,jdoe
+2025-08-14 11:58:09,IDS,Policy Violation,Critical,10.0.0.9,10.0.0.24,Blocked,jdoe
+2025-08-01 19:53:41,AD Server,Authentication Failure,High,10.0.0.34,10.0.0.9,Quarantined,gwhite
+2025-08-10 08:03:18,Antivirus,Data Exfiltration,High,10.0.0.19,10.0.0.14,Alert Generated,admin
+2025-08-10 15:59:06,Firewall,Policy Violation,High,10.0.0.36,10.0.0.23,Alert Generated,admin
+2025-08-02 03:28:18,Web Proxy,Data Exfiltration,Critical,10.0.0.18,10.0.0.45,Quarantined,jdoe
+2025-08-12 05:34:27,IDS,Policy Violation,Low,10.0.0.6,10.0.0.32,Investigated,asmith
+2025-08-01 10:55:19,Antivirus,Port Scan,Low,10.0.0.30,10.0.0.27,Alert Generated,jdoe
+2025-08-06 01:39:47,AD Server,Authentication Failure,Medium,10.0.0.5,10.0.0.1,Alert Generated,gwhite
+2025-08-06 06:17:24,Web Proxy,Port Scan,High,10.0.0.38,10.0.0.25,Blocked,jdoe
+2025-08-04 02:19:59,Antivirus,Policy Violation,Medium,10.0.0.9,10.0.0.44,Alert Generated,gwhite
+2025-08-06 07:50:39,Web Proxy,Authentication Failure,High,10.0.0.41,10.0.0.23,Blocked,admin
+2025-08-09 04:06:06,AD Server,Policy Violation,Low,10.0.0.9,10.0.0.24,Quarantined,admin
+2025-08-04 01:11:17,AD Server,Suspicious Traffic,Critical,10.0.0.28,10.0.0.16,Quarantined,jdoe
+2025-08-04 05:03:06,Antivirus,Suspicious Traffic,Critical,10.0.0.39,10.0.0.24,Investigated,admin
+2025-08-05 21:28:43,IDS,Authentication Failure,Critical,10.0.0.6,10.0.0.30,Quarantined,gwhite
+2025-08-02 08:27:47,Web Proxy,Policy Violation,Low,10.0.0.11,10.0.0.45,Quarantined,asmith
+2025-08-02 07:53:30,Web Proxy,Port Scan,Critical,10.0.0.23,10.0.0.38,Quarantined,asmith
+2025-08-09 00:43:10,IDS,Suspicious Traffic,Low,10.0.0.44,10.0.0.28,Alert Generated,mjohnson
+2025-08-14 09:20:03,Email Gateway,Data Exfiltration,Low,10.0.0.8,10.0.0.15,Blocked,gwhite
+2025-08-11 22:50:39,Web Proxy,Suspicious Traffic,Medium,10.0.0.42,10.0.0.31,Blocked,admin
+2025-08-12 05:57:59,Antivirus,Port Scan,High,10.0.0.9,10.0.0.42,Investigated,asmith
+2025-08-06 12:12:13,AD Server,Policy Violation,Medium,10.0.0.28,10.0.0.47,Investigated,jdoe
+2025-08-13 02:09:33,AD Server,Data Exfiltration,Critical,10.0.0.30,10.0.0.22,Investigated,asmith
+2025-08-07 15:31:59,IDS,Malware Detected,Critical,10.0.0.24,10.0.0.23,Quarantined,jdoe
+2025-08-04 05:09:41,AD Server,Policy Violation,Critical,10.0.0.9,10.0.0.42,Blocked,asmith
+2025-08-05 22:32:46,AD Server,Malware Detected,Medium,10.0.0.24,10.0.0.41,Investigated,mjohnson
+2025-08-04 04:06:18,Email Gateway,Authentication Failure,Low,10.0.0.45,10.0.0.9,Blocked,admin
+2025-08-06 04:04:01,Email Gateway,Data Exfiltration,Critical,10.0.0.19,10.0.0.9,Quarantined,gwhite
+2025-08-02 19:14:23,Firewall,Suspicious Traffic,Low,10.0.0.12,10.0.0.45,Blocked,jdoe
+2025-08-12 06:04:28,IDS,Policy Violation,Low,10.0.0.41,10.0.0.6,Blocked,jdoe
+2025-08-11 13:58:36,IDS,Policy Violation,Medium,10.0.0.11,10.0.0.34,Investigated,gwhite
+2025-08-08 18:21:51,Antivirus,Malware Detected,Critical,10.0.0.13,10.0.0.32,Investigated,gwhite
+2025-08-03 21:48:06,Web Proxy,Data Exfiltration,Low,10.0.0.37,10.0.0.42,Quarantined,gwhite
+2025-08-10 13:37:24,Web Proxy,Data Exfiltration,High,10.0.0.11,10.0.0.19,Alert Generated,gwhite
+2025-08-04 08:47:34,Antivirus,Port Scan,Critical,10.0.0.19,10.0.0.47,Investigated,asmith
+2025-08-08 23:13:54,Antivirus,Port Scan,High,10.0.0.36,10.0.0.11,Blocked,asmith
+2025-08-07 04:10:42,Antivirus,Policy Violation,High,10.0.0.9,10.0.0.9,Alert Generated,asmith
+2025-08-09 00:04:03,Web Proxy,Data Exfiltration,Low,10.0.0.18,10.0.0.36,Quarantined,asmith
+2025-08-04 21:07:28,AD Server,Authentication Failure,Medium,10.0.0.43,10.0.0.41,Alert Generated,mjohnson
+2025-08-05 17:05:50,Antivirus,Malware Detected,High,10.0.0.39,10.0.0.30,Investigated,admin
+2025-08-07 00:52:29,Firewall,Malware Detected,Medium,10.0.0.14,10.0.0.25,Quarantined,admin
+2025-08-11 14:21:09,Antivirus,Suspicious Traffic,Medium,10.0.0.47,10.0.0.34,Alert Generated,asmith
+2025-08-08 12:34:16,IDS,Malware Detected,Medium,10.0.0.2,10.0.0.44,Quarantined,admin
+2025-08-09 06:19:09,Antivirus,Data Exfiltration,Medium,10.0.0.19,10.0.0.5,Quarantined,admin
+2025-08-07 19:49:56,Email Gateway,Port Scan,Critical,10.0.0.40,10.0.0.27,Quarantined,admin
+2025-08-07 06:15:36,Web Proxy,Malware Detected,Medium,10.0.0.36,10.0.0.45,Alert Generated,asmith
+2025-08-03 16:22:03,Email Gateway,Data Exfiltration,High,10.0.0.30,10.0.0.37,Blocked,mjohnson
+2025-08-04 01:36:51,AD Server,Port Scan,Critical,10.0.0.46,10.0.0.25,Blocked,mjohnson
+2025-08-02 22:20:30,Web Proxy,Port Scan,Low,10.0.0.25,10.0.0.20,Quarantined,jdoe
+2025-08-12 13:06:42,Web Proxy,Authentication Failure,Low,10.0.0.28,10.0.0.19,Alert Generated,gwhite
+2025-08-01 09:28:10,IDS,Suspicious Traffic,Low,10.0.0.10,10.0.0.35,Quarantined,admin
+2025-08-02 23:26:37,Firewall,Data Exfiltration,Medium,10.0.0.9,10.0.0.31,Alert Generated,gwhite
+2025-08-02 07:02:11,AD Server,Suspicious Traffic,Low,10.0.0.32,10.0.0.30,Alert Generated,jdoe
+2025-08-03 20:13:02,AD Server,Authentication Failure,Critical,10.0.0.36,10.0.0.35,Quarantined,jdoe
+2025-08-10 03:39:47,Antivirus,Suspicious Traffic,Critical,10.0.0.18,10.0.0.8,Blocked,gwhite
+2025-08-06 23:21:57,Antivirus,Authentication Failure,Medium,10.0.0.29,10.0.0.17,Quarantined,jdoe
+2025-08-01 11:27:49,Antivirus,Malware Detected,Low,10.0.0.1,10.0.0.7,Investigated,gwhite
+2025-08-12 05:49:24,Antivirus,Port Scan,Critical,10.0.0.41,10.0.0.28,Investigated,gwhite
+2025-08-13 08:38:15,Firewall,Policy Violation,High,10.0.0.37,10.0.0.24,Alert Generated,jdoe
+2025-08-12 09:02:12,Web Proxy,Malware Detected,High,10.0.0.37,10.0.0.19,Quarantined,gwhite
+2025-08-12 21:20:12,Web Proxy,Data Exfiltration,Critical,10.0.0.47,10.0.0.32,Blocked,gwhite
+2025-08-13 15:43:06,Email Gateway,Data Exfiltration,Medium,10.0.0.20,10.0.0.39,Alert Generated,asmith
+2025-08-08 20:22:18,Web Proxy,Port Scan,Low,10.0.0.19,10.0.0.6,Alert Generated,jdoe
+2025-08-10 07:03:27,Antivirus,Malware Detected,Low,10.0.0.2,10.0.0.14,Investigated,admin
+2025-08-10 03:52:24,Email Gateway,Malware Detected,High,10.0.0.1,10.0.0.23,Alert Generated,jdoe
+2025-08-04 01:04:37,Email Gateway,Policy Violation,Low,10.0.0.33,10.0.0.42,Quarantined,asmith
+2025-08-02 21:00:07,Antivirus,Suspicious Traffic,Low,10.0.0.44,10.0.0.33,Blocked,gwhite
+2025-08-04 13:33:08,Firewall,Malware Detected,High,10.0.0.16,10.0.0.10,Blocked,asmith
+2025-08-11 19:22:02,IDS,Port Scan,High,10.0.0.28,10.0.0.46,Investigated,asmith
+2025-08-03 08:39:52,Antivirus,Data Exfiltration,Critical,10.0.0.44,10.0.0.10,Quarantined,gwhite
+2025-08-13 12:32:46,Email Gateway,Suspicious Traffic,Low,10.0.0.11,10.0.0.44,Quarantined,gwhite
+2025-08-11 23:15:25,AD Server,Authentication Failure,Medium,10.0.0.38,10.0.0.14,Alert Generated,admin
+2025-08-06 07:19:47,Antivirus,Data Exfiltration,Low,10.0.0.49,10.0.0.4,Blocked,mjohnson
+2025-08-14 19:22:59,Web Proxy,Data Exfiltration,Medium,10.0.0.41,10.0.0.32,Blocked,asmith
+2025-08-03 00:10:08,IDS,Data Exfiltration,Low,10.0.0.2,10.0.0.7,Investigated,mjohnson
+2025-08-05 00:25:15,IDS,Malware Detected,Low,10.0.0.38,10.0.0.31,Blocked,mjohnson
+2025-08-09 12:32:19,Antivirus,Authentication Failure,High,10.0.0.25,10.0.0.39,Investigated,gwhite
+2025-08-01 09:39:59,Email Gateway,Data Exfiltration,High,10.0.0.43,10.0.0.22,Quarantined,gwhite
+2025-08-05 01:15:54,Email Gateway,Data Exfiltration,High,10.0.0.43,10.0.0.24,Investigated,jdoe
+2025-08-14 19:08:15,Email Gateway,Authentication Failure,Low,10.0.0.30,10.0.0.27,Blocked,jdoe
+2025-08-11 06:44:15,Antivirus,Port Scan,Medium,10.0.0.37,10.0.0.37,Blocked,gwhite
+2025-08-01 17:32:03,Web Proxy,Data Exfiltration,Medium,10.0.0.4,10.0.0.45,Quarantined,jdoe
+2025-08-11 20:51:36,Email Gateway,Malware Detected,Medium,10.0.0.21,10.0.0.49,Quarantined,jdoe
+2025-08-01 00:50:31,IDS,Port Scan,Medium,10.0.0.3,10.0.0.32,Quarantined,jdoe
+2025-08-04 17:44:15,IDS,Malware Detected,Low,10.0.0.29,10.0.0.17,Blocked,jdoe
+2025-08-02 07:10:16,Email Gateway,Policy Violation,Medium,10.0.0.24,10.0.0.13,Quarantined,asmith
+2025-08-07 09:12:55,Web Proxy,Suspicious Traffic,Medium,10.0.0.9,10.0.0.25,Quarantined,asmith
+2025-08-14 11:23:48,Web Proxy,Policy Violation,High,10.0.0.16,10.0.0.14,Blocked,gwhite
+2025-08-07 10:59:54,Antivirus,Suspicious Traffic,Medium,10.0.0.45,10.0.0.42,Quarantined,jdoe
+2025-08-04 21:50:22,Web Proxy,Suspicious Traffic,Medium,10.0.0.10,10.0.0.28,Quarantined,asmith
+2025-08-04 06:22:09,IDS,Policy Violation,Medium,10.0.0.45,10.0.0.40,Alert Generated,mjohnson
+2025-08-06 03:25:54,Firewall,Port Scan,High,10.0.0.12,10.0.0.30,Alert Generated,mjohnson
+2025-08-07 07:19:23,IDS,Data Exfiltration,High,10.0.0.19,10.0.0.44,Blocked,jdoe
+2025-08-03 07:17:32,Web Proxy,Suspicious Traffic,Medium,10.0.0.12,10.0.0.43,Blocked,gwhite
+2025-08-04 08:33:03,Antivirus,Authentication Failure,Medium,10.0.0.42,10.0.0.36,Quarantined,admin
+2025-08-08 10:10:55,IDS,Data Exfiltration,Medium,10.0.0.42,10.0.0.21,Quarantined,jdoe
+2025-08-10 19:32:49,Antivirus,Policy Violation,Medium,10.0.0.8,10.0.0.4,Alert Generated,gwhite
+2025-08-04 11:45:57,AD Server,Port Scan,Critical,10.0.0.30,10.0.0.10,Quarantined,gwhite
+2025-08-05 08:56:00,IDS,Port Scan,High,10.0.0.22,10.0.0.6,Blocked,jdoe
+2025-08-01 07:13:29,IDS,Authentication Failure,High,10.0.0.44,10.0.0.46,Alert Generated,jdoe
+2025-08-10 02:29:09,IDS,Malware Detected,High,10.0.0.22,10.0.0.41,Investigated,mjohnson
+2025-08-12 00:10:25,AD Server,Malware Detected,Medium,10.0.0.20,10.0.0.39,Alert Generated,mjohnson
+2025-08-10 19:48:49,IDS,Suspicious Traffic,High,10.0.0.33,10.0.0.49,Alert Generated,mjohnson
+2025-08-07 10:50:04,Web Proxy,Policy Violation,High,10.0.0.35,10.0.0.36,Blocked,asmith
+2025-08-03 04:42:46,Email Gateway,Authentication Failure,Medium,10.0.0.34,10.0.0.29,Investigated,jdoe
+2025-08-14 21:08:56,AD Server,Policy Violation,Critical,10.0.0.14,10.0.0.22,Quarantined,admin
+2025-08-06 16:36:01,Firewall,Malware Detected,Low,10.0.0.8,10.0.0.44,Blocked,jdoe
+2025-08-02 22:51:14,Firewall,Malware Detected,Medium,10.0.0.25,10.0.0.25,Quarantined,mjohnson
+2025-08-10 01:55:03,AD Server,Authentication Failure,High,10.0.0.24,10.0.0.22,Alert Generated,asmith
+2025-08-13 10:05:42,Antivirus,Port Scan,Critical,10.0.0.15,10.0.0.5,Quarantined,admin
+2025-08-07 08:02:10,AD Server,Policy Violation,Medium,10.0.0.33,10.0.0.32,Quarantined,mjohnson
+2025-08-13 13:00:55,AD Server,Policy Violation,Critical,10.0.0.21,10.0.0.31,Alert Generated,admin
+2025-08-07 07:03:54,Web Proxy,Data Exfiltration,Medium,10.0.0.16,10.0.0.19,Alert Generated,jdoe
+2025-08-14 04:53:28,Email Gateway,Data Exfiltration,Critical,10.0.0.28,10.0.0.27,Alert Generated,jdoe
+2025-08-07 19:10:53,AD Server,Data Exfiltration,High,10.0.0.41,10.0.0.36,Alert Generated,jdoe
+2025-08-10 04:02:57,AD Server,Port Scan,Low,10.0.0.16,10.0.0.27,Alert Generated,gwhite
+2025-08-09 01:47:08,Web Proxy,Suspicious Traffic,High,10.0.0.6,10.0.0.43,Investigated,admin
+2025-08-12 06:15:15,AD Server,Port Scan,Low,10.0.0.40,10.0.0.36,Alert Generated,asmith
+2025-08-01 11:28:01,Antivirus,Suspicious Traffic,Critical,10.0.0.43,10.0.0.22,Investigated,gwhite
+2025-08-06 19:08:02,Email Gateway,Data Exfiltration,Low,10.0.0.1,10.0.0.22,Investigated,gwhite
+2025-08-13 11:53:32,IDS,Authentication Failure,Low,10.0.0.31,10.0.0.33,Investigated,asmith
+2025-08-11 15:23:56,IDS,Authentication Failure,Low,10.0.0.37,10.0.0.5,Blocked,gwhite
+2025-08-07 06:07:18,IDS,Policy Violation,High,10.0.0.15,10.0.0.4,Quarantined,admin
+2025-08-07 03:36:59,Firewall,Suspicious Traffic,Critical,10.0.0.39,10.0.0.6,Investigated,mjohnson
+2025-08-05 03:52:28,Email Gateway,Port Scan,High,10.0.0.34,10.0.0.4,Quarantined,jdoe
+2025-08-05 15:22:42,AD Server,Port Scan,High,10.0.0.24,10.0.0.48,Quarantined,asmith
+2025-08-01 00:59:52,AD Server,Suspicious Traffic,Low,10.0.0.46,10.0.0.39,Blocked,jdoe
+2025-08-04 23:19:13,Antivirus,Data Exfiltration,Medium,10.0.0.30,10.0.0.32,Investigated,asmith
+2025-08-01 08:46:42,Email Gateway,Authentication Failure,High,10.0.0.10,10.0.0.5,Blocked,admin
+2025-08-09 04:28:15,Email Gateway,Policy Violation,Medium,10.0.0.17,10.0.0.34,Blocked,jdoe
+2025-08-11 03:24:29,AD Server,Suspicious Traffic,Low,10.0.0.3,10.0.0.18,Quarantined,asmith
+2025-08-09 12:52:12,Web Proxy,Authentication Failure,High,10.0.0.42,10.0.0.3,Blocked,mjohnson
+2025-08-11 09:17:01,Firewall,Suspicious Traffic,Critical,10.0.0.43,10.0.0.46,Alert Generated,jdoe
+2025-08-12 10:47:15,Web Proxy,Malware Detected,Low,10.0.0.28,10.0.0.2,Quarantined,gwhite
+2025-08-08 14:50:51,AD Server,Policy Violation,Critical,10.0.0.5,10.0.0.25,Investigated,jdoe
+2025-08-12 22:52:37,Web Proxy,Port Scan,Medium,10.0.0.5,10.0.0.49,Investigated,admin
+2025-08-05 04:49:28,Email Gateway,Data Exfiltration,Critical,10.0.0.43,10.0.0.34,Blocked,jdoe
+2025-08-07 23:16:31,Web Proxy,Authentication Failure,Medium,10.0.0.45,10.0.0.42,Quarantined,mjohnson
+2025-08-03 15:08:07,AD Server,Data Exfiltration,Medium,10.0.0.22,10.0.0.49,Blocked,admin
+2025-08-07 06:25:35,Web Proxy,Suspicious Traffic,High,10.0.0.48,10.0.0.34,Alert Generated,admin
+2025-08-08 11:57:17,IDS,Authentication Failure,High,10.0.0.2,10.0.0.24,Blocked,jdoe
+2025-08-14 22:21:07,Antivirus,Policy Violation,Critical,10.0.0.38,10.0.0.49,Blocked,jdoe
+2025-08-13 16:06:13,Web Proxy,Policy Violation,High,10.0.0.37,10.0.0.5,Alert Generated,mjohnson
+2025-08-12 00:10:17,Web Proxy,Policy Violation,High,10.0.0.14,10.0.0.39,Alert Generated,gwhite
+2025-08-12 21:58:27,Email Gateway,Suspicious Traffic,Critical,10.0.0.33,10.0.0.22,Investigated,mjohnson
+2025-08-02 02:43:14,Firewall,Data Exfiltration,Critical,10.0.0.7,10.0.0.3,Quarantined,jdoe
+2025-08-10 14:25:13,Email Gateway,Port Scan,Critical,10.0.0.41,10.0.0.17,Investigated,jdoe
+2025-08-11 19:22:38,AD Server,Port Scan,Medium,10.0.0.49,10.0.0.18,Blocked,mjohnson
+2025-08-13 04:42:14,Antivirus,Policy Violation,Medium,10.0.0.3,10.0.0.5,Blocked,gwhite
+2025-08-05 12:42:27,Web Proxy,Authentication Failure,High,10.0.0.12,10.0.0.45,Blocked,admin
+2025-08-11 09:56:36,AD Server,Suspicious Traffic,Critical,10.0.0.19,10.0.0.23,Quarantined,admin
+2025-08-10 21:22:39,Antivirus,Data Exfiltration,Medium,10.0.0.7,10.0.0.22,Quarantined,jdoe
+2025-08-06 04:09:50,AD Server,Data Exfiltration,Low,10.0.0.8,10.0.0.26,Investigated,gwhite
+2025-08-02 10:07:28,AD Server,Port Scan,High,10.0.0.23,10.0.0.38,Quarantined,mjohnson
+2025-08-04 19:54:52,Email Gateway,Policy Violation,Critical,10.0.0.13,10.0.0.47,Investigated,mjohnson
+2025-08-02 03:49:10,AD Server,Suspicious Traffic,High,10.0.0.41,10.0.0.6,Investigated,mjohnson
+2025-08-11 02:37:02,Email Gateway,Policy Violation,Low,10.0.0.30,10.0.0.38,Investigated,mjohnson
+2025-08-04 01:24:25,Email Gateway,Malware Detected,High,10.0.0.4,10.0.0.31,Blocked,gwhite
+2025-08-14 06:39:37,Email Gateway,Suspicious Traffic,Low,10.0.0.10,10.0.0.32,Quarantined,mjohnson
+2025-08-03 03:20:41,Email Gateway,Suspicious Traffic,Low,10.0.0.28,10.0.0.40,Quarantined,admin
+2025-08-14 08:06:01,Antivirus,Policy Violation,High,10.0.0.39,10.0.0.44,Blocked,mjohnson
+2025-08-07 03:55:19,AD Server,Authentication Failure,Critical,10.0.0.14,10.0.0.23,Blocked,asmith
+2025-08-11 23:40:06,Web Proxy,Authentication Failure,Low,10.0.0.21,10.0.0.30,Quarantined,gwhite
+2025-08-13 15:50:04,Email Gateway,Port Scan,High,10.0.0.34,10.0.0.8,Investigated,admin
+2025-08-04 11:18:43,IDS,Policy Violation,High,10.0.0.28,10.0.0.10,Blocked,admin
+2025-08-04 21:51:56,AD Server,Port Scan,High,10.0.0.36,10.0.0.49,Alert Generated,asmith
+2025-08-11 19:58:58,AD Server,Malware Detected,Medium,10.0.0.20,10.0.0.22,Investigated,admin
+2025-08-03 20:28:17,Web Proxy,Suspicious Traffic,Low,10.0.0.6,10.0.0.35,Quarantined,admin
+2025-08-08 19:26:16,IDS,Policy Violation,Medium,10.0.0.30,10.0.0.43,Quarantined,asmith
+2025-08-01 13:17:28,AD Server,Malware Detected,High,10.0.0.38,10.0.0.10,Blocked,jdoe
+2025-08-06 16:43:50,AD Server,Authentication Failure,High,10.0.0.16,10.0.0.14,Blocked,gwhite
+2025-08-13 11:17:03,Antivirus,Policy Violation,Low,10.0.0.5,10.0.0.17,Quarantined,asmith
+2025-08-07 21:58:09,Email Gateway,Data Exfiltration,Medium,10.0.0.26,10.0.0.19,Quarantined,jdoe
+2025-08-09 00:36:32,Web Proxy,Policy Violation,Medium,10.0.0.25,10.0.0.42,Alert Generated,mjohnson
+2025-08-06 11:22:24,Web Proxy,Authentication Failure,High,10.0.0.10,10.0.0.8,Investigated,gwhite
+2025-08-05 21:19:26,AD Server,Data Exfiltration,High,10.0.0.22,10.0.0.34,Investigated,jdoe
+2025-08-12 18:43:29,IDS,Malware Detected,Medium,10.0.0.1,10.0.0.28,Investigated,admin
+2025-08-10 20:51:58,AD Server,Malware Detected,Low,10.0.0.15,10.0.0.43,Investigated,mjohnson
+2025-08-11 01:59:39,Email Gateway,Malware Detected,Critical,10.0.0.8,10.0.0.48,Quarantined,jdoe
+2025-08-03 10:32:12,AD Server,Authentication Failure,High,10.0.0.27,10.0.0.46,Blocked,admin
+2025-08-02 05:05:35,Web Proxy,Port Scan,Low,10.0.0.20,10.0.0.17,Quarantined,gwhite
+2025-08-11 16:55:24,Web Proxy,Authentication Failure,Medium,10.0.0.45,10.0.0.10,Investigated,mjohnson
+2025-08-11 20:49:05,AD Server,Suspicious Traffic,Low,10.0.0.41,10.0.0.36,Investigated,asmith
+2025-08-08 23:02:51,Firewall,Authentication Failure,High,10.0.0.24,10.0.0.13,Quarantined,mjohnson
+2025-08-13 08:51:27,Web Proxy,Policy Violation,High,10.0.0.47,10.0.0.35,Blocked,asmith
+2025-08-04 16:58:20,Firewall,Port Scan,Low,10.0.0.49,10.0.0.21,Blocked,jdoe
+2025-08-01 11:52:49,IDS,Policy Violation,High,10.0.0.39,10.0.0.20,Quarantined,jdoe
+2025-08-04 20:43:41,Antivirus,Policy Violation,Critical,10.0.0.47,10.0.0.47,Quarantined,admin
+2025-08-01 19:29:20,IDS,Policy Violation,Critical,10.0.0.42,10.0.0.45,Blocked,mjohnson
+2025-08-11 21:07:47,AD Server,Port Scan,Low,10.0.0.38,10.0.0.34,Quarantined,asmith
+2025-08-05 22:53:13,IDS,Authentication Failure,Critical,10.0.0.13,10.0.0.33,Investigated,jdoe
+2025-08-02 04:37:57,Email Gateway,Port Scan,Low,10.0.0.1,10.0.0.49,Investigated,mjohnson
+2025-08-07 15:32:03,IDS,Suspicious Traffic,High,10.0.0.34,10.0.0.42,Investigated,gwhite
+2025-08-09 10:52:57,Web Proxy,Data Exfiltration,Medium,10.0.0.1,10.0.0.19,Blocked,asmith
+2025-08-05 02:20:22,IDS,Policy Violation,Medium,10.0.0.3,10.0.0.27,Alert Generated,admin
+2025-08-02 02:46:29,AD Server,Port Scan,Low,10.0.0.9,10.0.0.37,Alert Generated,jdoe
+2025-08-11 21:48:13,Web Proxy,Authentication Failure,Low,10.0.0.25,10.0.0.6,Alert Generated,jdoe
+2025-08-08 22:01:31,Antivirus,Port Scan,Medium,10.0.0.34,10.0.0.25,Alert Generated,asmith
+2025-08-13 03:36:57,Web Proxy,Suspicious Traffic,Medium,10.0.0.34,10.0.0.29,Blocked,asmith
+2025-08-07 16:06:19,Web Proxy,Policy Violation,High,10.0.0.38,10.0.0.24,Alert Generated,jdoe
+2025-08-13 11:59:56,AD Server,Port Scan,Low,10.0.0.12,10.0.0.35,Alert Generated,admin
+2025-08-04 18:46:25,Web Proxy,Authentication Failure,Medium,10.0.0.10,10.0.0.46,Quarantined,mjohnson
+2025-08-01 03:33:43,IDS,Policy Violation,Low,10.0.0.20,10.0.0.7,Alert Generated,gwhite
+2025-08-10 18:41:15,Firewall,Suspicious Traffic,Low,10.0.0.10,10.0.0.21,Investigated,asmith
+2025-08-02 09:19:03,Firewall,Malware Detected,Low,10.0.0.10,10.0.0.38,Alert Generated,jdoe
+2025-08-08 13:10:17,Antivirus,Malware Detected,Low,10.0.0.20,10.0.0.5,Investigated,asmith
+2025-08-07 18:02:19,AD Server,Malware Detected,Low,10.0.0.4,10.0.0.3,Alert Generated,jdoe

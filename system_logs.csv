@@ -1,0 +1,4 @@
+Timestamp,System_ID,Event,Status,Severity
+2025-09-12 11:00:10,SYS-01,System Boot,Success,Low
+2025-09-12 11:05:44,SYS-02,Driver Installed,Success,Low
+2025-09-12 11:10:33,SYS-01,Update Completed,Success,Medium
